@@ -1,0 +1,29 @@
+# core
+pandas
+numpy
+python-dotenv
+pydantic
+requests
+beautifulsoup4
+lxml
+tqdm
+
+# ML / NLP
+scikit-learn
+scipy
+nltk
+
+# API + Dashboard
+fastapi
+uvicorn
+streamlit
+
+# GCP
+google-cloud-bigquery
+google-cloud-storage
+google-auth
+# opcional: para practicar pipelines portables
+apache-beam[gcp]
+
+# utilidades
+joblib
