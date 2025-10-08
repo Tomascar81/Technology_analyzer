@@ -2,7 +2,7 @@
 pandas
 numpy
 python-dotenv
-pydantic
+pydantic-settings
 requests
 beautifulsoup4
 lxml

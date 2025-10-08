@@ -1,0 +1,501 @@
+id,brand,model,category,price_usd,rating,text,date,source,text_clean,is_neg,is_pos,aspects,dt
+0,Google,Google Sm-78,SmartLock,199,1,La pantalla es muy brillante y no es muy buena para la vista,2025-04-18,dummy,la pantalla es muy brillante y no es muy buena para la vista,1,0,['screen'],2025-04-18
+1,Sennheiser,Sennheiser Sm-47,SmartTV,99,2,El rendimiento es muy bajo y no es muy bueno,2025-09-04,dummy,el rendimiento es muy bajo y no es muy bueno,1,0,['performance'],2025-09-04
+2,Acer,Acer Sm-89,SmartDoorbell,149,2,El rendimiento es muy bajo y no es muy bueno,2025-08-17,dummy,el rendimiento es muy bajo y no es muy bueno,1,0,['performance'],2025-08-17
+3,Philips,Philips Sm-89,SmartSpeaker,149,3,El sonido es muy bajo y no es muy bueno,2025-09-12,dummy,el sonido es muy bajo y no es muy bueno,0,0,[],2025-09-12
+4,LG,LG Mo-37,Monitor,149,5,Pantalla nítida y colores vibrantes,2025-07-25,dummy,pantalla nítida y colores vibrantes,0,1,['screen'],2025-07-25
+5,Asus,Asus Sm-98,SmartCamera,199,2,La pantalla es muy brillante y no es muy buena para la vista,2025-07-17,dummy,la pantalla es muy brillante y no es muy buena para la vista,1,0,['screen'],2025-07-17
+6,Microsoft,Microsoft Sm-67,SmartCamera,699,5,El rendimiento es muy bueno y la batería dura mucho,2025-05-09,dummy,el rendimiento es muy bueno y la batería dura mucho,0,1,"['battery', 'performance']",2025-05-09
+7,Panasonic,Panasonic Sm-73,SmartDoorbell,199,3,El sonido es muy bajo y no es muy bueno,2025-08-19,dummy,el sonido es muy bajo y no es muy bueno,0,0,[],2025-08-19
+8,Philips,Philips Sm-59,SmartLock,199,3,Se calienta y la batería dura poco,2025-04-01,dummy,se calienta y la batería dura poco,0,0,['battery'],2025-04-01
+9,Sennheiser,Sennheiser Sm-71,SmartDoorbell,149,3,El sonido es muy bajo y no es muy bueno,2025-09-16,dummy,el sonido es muy bajo y no es muy bueno,0,0,[],2025-09-16
+10,HyperX,HyperX Sm-11,SmartDoorbell,499,2,"Construcción frágil, cruje al presionar",2025-08-30,dummy,"construcción frágil, cruje al presionar",1,0,['build'],2025-08-30
+11,Lenovo,Lenovo La-47,Laptop,299,3,La pantalla es muy brillante y no es muy buena para la vista,2025-04-26,dummy,la pantalla es muy brillante y no es muy buena para la vista,0,0,['screen'],2025-04-26
+12,Toshiba,Toshiba He-20,Headphones,149,3,El sonido es muy bajo y no es muy bueno,2025-04-17,dummy,el sonido es muy bajo y no es muy bueno,0,0,[],2025-04-17
+13,Microsoft,Microsoft Ta-11,Tablet,199,4,El sonido es muy bueno y la batería dura mucho,2025-08-11,dummy,el sonido es muy bueno y la batería dura mucho,0,1,['battery'],2025-08-11
+14,Samsung,Samsung Sm-35,SmartSecurity,399,3,"Construcción frágil, cruje al presionar",2025-06-25,dummy,"construcción frágil, cruje al presionar",0,0,['build'],2025-06-25
+15,Sennheiser,Sennheiser Sm-40,SmartCamera,199,4,Excelente batería y buen rendimiento,2025-08-27,dummy,excelente batería y buen rendimiento,0,1,"['battery', 'performance']",2025-08-27
+16,Apple,Apple Sm-54,Smartwatch,699,3,La pantalla es muy brillante y no es muy buena para la vista,2025-04-29,dummy,la pantalla es muy brillante y no es muy buena para la vista,0,0,['screen'],2025-04-29
+17,LG,LG He-76,Headphones,399,3,El rendimiento es muy bajo y no es muy bueno,2025-06-11,dummy,el rendimiento es muy bajo y no es muy bueno,0,0,['performance'],2025-06-11
+18,Intel,Intel Mo-13,Monitor,199,1,Se calienta y la batería dura poco,2025-03-02,dummy,se calienta y la batería dura poco,1,0,['battery'],2025-03-02
+19,Sony,Sony Mo-96,Monitor,149,3,El software tiene bugs frecuentes,2025-08-17,dummy,el software tiene bugs frecuentes,0,0,['software'],2025-08-17
+20,Microsoft,Microsoft Sm-97,SmartSpeaker,499,4,El diseño es muy bueno y la batería dura mucho,2025-02-17,dummy,el diseño es muy bueno y la batería dura mucho,0,1,['battery'],2025-02-17
+21,Lenovo,Lenovo Sm-60,SmartTV,99,4,Excelente batería y buen rendimiento,2025-02-19,dummy,excelente batería y buen rendimiento,0,1,"['battery', 'performance']",2025-02-19
+22,Bose,Bose Sm-91,SmartTV,399,4,El hardware es muy bueno y la batería dura mucho,2025-06-27,dummy,el hardware es muy bueno y la batería dura mucho,0,1,['battery'],2025-06-27
+23,LG,LG Sm-95,Smartwatch,399,3,"Construcción frágil, cruje al presionar",2025-06-26,dummy,"construcción frágil, cruje al presionar",0,0,['build'],2025-06-26
+24,Panasonic,Panasonic Sm-87,SmartCamera,999,2,El sonido es muy bajo y no es muy bueno,2025-09-01,dummy,el sonido es muy bajo y no es muy bueno,1,0,[],2025-09-01
+25,Microsoft,Microsoft Sm-59,SmartLight,399,2,El rendimiento es muy bajo y no es muy bueno,2025-05-08,dummy,el rendimiento es muy bajo y no es muy bueno,1,0,['performance'],2025-05-08
+26,Panasonic,Panasonic Sm-29,SmartLock,199,3,El sonido es muy bajo y no es muy bueno,2025-03-06,dummy,el sonido es muy bajo y no es muy bueno,0,0,[],2025-03-06
+27,Bose,Bose Ke-40,Keyboard,99,3,Se calienta y la batería dura poco,2025-07-12,dummy,se calienta y la batería dura poco,0,0,['battery'],2025-07-12
+28,Toshiba,Toshiba Sm-90,SmartTV,99,3,Se calienta y la batería dura poco,2025-06-25,dummy,se calienta y la batería dura poco,0,0,['battery'],2025-06-25
+29,Bose,Bose La-48,Laptop,399,3,El software tiene bugs frecuentes,2025-09-12,dummy,el software tiene bugs frecuentes,0,0,['software'],2025-09-12
+30,Samsung,Samsung Sm-82,SmartDoorbell,199,1,El sonido es muy bajo y no es muy bueno,2025-06-04,dummy,el sonido es muy bajo y no es muy bueno,1,0,[],2025-06-04
+31,Philips,Philips Sm-13,SmartLock,149,5,El software es muy bueno y la batería dura mucho,2025-07-03,dummy,el software es muy bueno y la batería dura mucho,0,1,"['battery', 'software']",2025-07-03
+32,Samsung,Samsung He-41,Headphones,699,5,El precio es muy bueno y la batería dura mucho,2025-06-29,dummy,el precio es muy bueno y la batería dura mucho,0,1,['battery'],2025-06-29
+33,AMD,AMD Sm-56,Smartwatch,299,4,Relación precio calidad muy buena,2025-07-29,dummy,relación precio calidad muy buena,0,1,['build'],2025-07-29
+34,Samsung,Samsung Sm-27,SmartLight,499,4,Pantalla nítida y colores vibrantes,2025-08-30,dummy,pantalla nítida y colores vibrantes,0,1,['screen'],2025-08-30
+35,Philips,Philips Sm-93,SmartLight,299,4,El rendimiento es muy bueno y la batería dura mucho,2025-03-10,dummy,el rendimiento es muy bueno y la batería dura mucho,0,1,"['battery', 'performance']",2025-03-10
+36,Bose,Bose Sm-75,SmartSecurity,299,4,El precio es muy bueno y la batería dura mucho,2025-10-02,dummy,el precio es muy bueno y la batería dura mucho,0,1,['battery'],2025-10-02
+37,Corsair,Corsair Mo-54,Monitor,199,2,El sonido es muy bajo y no es muy bueno,2025-07-27,dummy,el sonido es muy bajo y no es muy bueno,1,0,[],2025-07-27
+38,Bose,Bose Sm-17,Smartwatch,499,3,El rendimiento es muy bajo y no es muy bueno,2025-07-24,dummy,el rendimiento es muy bajo y no es muy bueno,0,0,['performance'],2025-07-24
+39,Acer,Acer La-64,Laptop,149,2,El rendimiento es muy bajo y no es muy bueno,2025-06-24,dummy,el rendimiento es muy bajo y no es muy bueno,1,0,['performance'],2025-06-24
+40,Google,Google Sm-22,SmartDoorbell,399,4,El hardware es muy bueno y la batería dura mucho,2025-08-23,dummy,el hardware es muy bueno y la batería dura mucho,0,1,['battery'],2025-08-23
+41,Panasonic,Panasonic Sm-52,SmartLight,399,5,El diseño es muy bueno y la batería dura mucho,2025-03-14,dummy,el diseño es muy bueno y la batería dura mucho,0,1,['battery'],2025-03-14
+42,Panasonic,Panasonic He-88,Headphones,999,1,El software tiene bugs frecuentes,2025-09-02,dummy,el software tiene bugs frecuentes,1,0,['software'],2025-09-02
+43,Google,Google Sm-95,SmartSpeaker,99,5,El hardware es muy bueno y la batería dura mucho,2025-04-04,dummy,el hardware es muy bueno y la batería dura mucho,0,1,['battery'],2025-04-04
+44,Philips,Philips Sm-25,SmartCamera,699,3,La pantalla es muy brillante y no es muy buena para la vista,2025-08-15,dummy,la pantalla es muy brillante y no es muy buena para la vista,0,0,['screen'],2025-08-15
+45,Bose,Bose Sm-63,SmartHome,699,3,Se calienta y la batería dura poco,2025-04-14,dummy,se calienta y la batería dura poco,0,0,['battery'],2025-04-14
+46,Razer,Razer Sm-86,SmartCamera,499,3,El sonido es muy bajo y no es muy bueno,2025-07-26,dummy,el sonido es muy bajo y no es muy bueno,0,0,[],2025-07-26
+47,Samsung,Samsung Sm-60,SmartSpeaker,149,5,El rendimiento es muy bueno y la batería dura mucho,2025-04-06,dummy,el rendimiento es muy bueno y la batería dura mucho,0,1,"['battery', 'performance']",2025-04-06
+48,Sony,Sony Mo-37,Monitor,999,5,Pantalla nítida y colores vibrantes,2025-04-01,dummy,pantalla nítida y colores vibrantes,0,1,['screen'],2025-04-01
+49,Intel,Intel Ke-99,Keyboard,399,2,El software tiene bugs frecuentes,2025-07-08,dummy,el software tiene bugs frecuentes,1,0,['software'],2025-07-08
+50,Bose,Bose Sm-78,SmartSpeaker,499,2,La pantalla es muy brillante y no es muy buena para la vista,2025-08-06,dummy,la pantalla es muy brillante y no es muy buena para la vista,1,0,['screen'],2025-08-06
+51,Toshiba,Toshiba Ta-25,Tablet,149,3,Se calienta y la batería dura poco,2025-04-26,dummy,se calienta y la batería dura poco,0,0,['battery'],2025-04-26
+52,Sony,Sony Sm-58,SmartDoorbell,499,5,El rendimiento es muy bueno y la batería dura mucho,2025-07-03,dummy,el rendimiento es muy bueno y la batería dura mucho,0,1,"['battery', 'performance']",2025-07-03
+53,Bose,Bose La-86,Laptop,399,5,Pantalla nítida y colores vibrantes,2025-06-29,dummy,pantalla nítida y colores vibrantes,0,1,['screen'],2025-06-29
+54,Nvidia,Nvidia Sm-34,SmartThermostat,699,2,La pantalla es muy brillante y no es muy buena para la vista,2025-05-12,dummy,la pantalla es muy brillante y no es muy buena para la vista,1,0,['screen'],2025-05-12
+55,Beats,Beats Sm-81,SmartTV,149,3,Se calienta y la batería dura poco,2025-08-23,dummy,se calienta y la batería dura poco,0,0,['battery'],2025-08-23
+56,Beats,Beats Sm-56,SmartSecurity,99,3,El software tiene bugs frecuentes,2025-05-15,dummy,el software tiene bugs frecuentes,0,0,['software'],2025-05-15
+57,JBL,JBL Sm-38,Smartphone,999,5,Relación precio calidad muy buena,2025-10-03,dummy,relación precio calidad muy buena,0,1,['build'],2025-10-03
+58,SteelSeries,SteelSeries Ke-80,Keyboard,299,4,El rendimiento es muy bueno y la batería dura mucho,2025-07-27,dummy,el rendimiento es muy bueno y la batería dura mucho,0,1,"['battery', 'performance']",2025-07-27
+59,Google,Google Sm-83,SmartThermostat,499,2,Se calienta y la batería dura poco,2025-09-28,dummy,se calienta y la batería dura poco,1,0,['battery'],2025-09-28
+60,Nintendo,Nintendo Sm-14,SmartLock,149,3,La pantalla es muy brillante y no es muy buena para la vista,2025-03-16,dummy,la pantalla es muy brillante y no es muy buena para la vista,0,0,['screen'],2025-03-16
+61,Acer,Acer Sm-25,SmartThermostat,149,2,El rendimiento es muy bajo y no es muy bueno,2025-02-24,dummy,el rendimiento es muy bajo y no es muy bueno,1,0,['performance'],2025-02-24
+62,Logitech,Logitech Ta-35,Tablet,399,2,"Construcción frágil, cruje al presionar",2025-05-20,dummy,"construcción frágil, cruje al presionar",1,0,['build'],2025-05-20
+63,Philips,Philips Sm-52,SmartDoorbell,499,3,El sonido es muy bajo y no es muy bueno,2025-06-15,dummy,el sonido es muy bajo y no es muy bueno,0,0,[],2025-06-15
+64,Intel,Intel Ke-30,Keyboard,999,5,El rendimiento es muy bueno y la batería dura mucho,2025-08-25,dummy,el rendimiento es muy bueno y la batería dura mucho,0,1,"['battery', 'performance']",2025-08-25
+65,Toshiba,Toshiba Sm-85,SmartSecurity,499,1,El rendimiento es muy bajo y no es muy bueno,2025-08-02,dummy,el rendimiento es muy bajo y no es muy bueno,1,0,['performance'],2025-08-02
+66,Beats,Beats Sm-25,SmartSecurity,499,2,"Construcción frágil, cruje al presionar",2025-09-07,dummy,"construcción frágil, cruje al presionar",1,0,['build'],2025-09-07
+67,Apple,Apple Sm-71,SmartDoorbell,99,4,El precio es muy bueno y la batería dura mucho,2025-04-30,dummy,el precio es muy bueno y la batería dura mucho,0,1,['battery'],2025-04-30
+68,Nvidia,Nvidia Mo-12,Monitor,299,2,Se calienta y la batería dura poco,2025-07-24,dummy,se calienta y la batería dura poco,1,0,['battery'],2025-07-24
+69,Samsung,Samsung Sm-82,SmartLock,99,3,El sonido es muy bajo y no es muy bueno,2025-09-27,dummy,el sonido es muy bajo y no es muy bueno,0,0,[],2025-09-27
+70,Bose,Bose Sm-76,SmartLock,499,3,El sonido es muy bajo y no es muy bueno,2025-06-01,dummy,el sonido es muy bajo y no es muy bueno,0,0,[],2025-06-01
+71,Acer,Acer Sm-47,Smartphone,699,1,La pantalla es muy brillante y no es muy buena para la vista,2025-09-03,dummy,la pantalla es muy brillante y no es muy buena para la vista,1,0,['screen'],2025-09-03
+72,Philips,Philips Mo-84,Monitor,99,3,El sonido es muy bajo y no es muy bueno,2025-05-10,dummy,el sonido es muy bajo y no es muy bueno,0,0,[],2025-05-10
+73,Nintendo,Nintendo Sm-63,SmartDoorbell,99,5,Pantalla nítida y colores vibrantes,2025-09-03,dummy,pantalla nítida y colores vibrantes,0,1,['screen'],2025-09-03
+74,Logitech,Logitech Sm-19,SmartSpeaker,199,5,Relación precio calidad muy buena,2025-04-13,dummy,relación precio calidad muy buena,0,1,['build'],2025-04-13
+75,Nintendo,Nintendo Sm-76,SmartDoorbell,399,4,El software es muy bueno y la batería dura mucho,2025-03-25,dummy,el software es muy bueno y la batería dura mucho,0,1,"['battery', 'software']",2025-03-25
+76,Philips,Philips Sm-12,SmartLock,399,5,El hardware es muy bueno y la batería dura mucho,2025-08-21,dummy,el hardware es muy bueno y la batería dura mucho,0,1,['battery'],2025-08-21
+77,LG,LG Mo-36,Monitor,399,1,La pantalla es muy brillante y no es muy buena para la vista,2025-05-13,dummy,la pantalla es muy brillante y no es muy buena para la vista,1,0,['screen'],2025-05-13
+78,LG,LG Sm-21,Smartphone,299,5,El rendimiento es muy bueno y la batería dura mucho,2025-09-17,dummy,el rendimiento es muy bueno y la batería dura mucho,0,1,"['battery', 'performance']",2025-09-17
+79,Toshiba,Toshiba La-87,Laptop,699,2,El rendimiento es muy bajo y no es muy bueno,2025-09-28,dummy,el rendimiento es muy bajo y no es muy bueno,1,0,['performance'],2025-09-28
+80,Samsung,Samsung Sm-75,SmartLock,399,4,El hardware es muy bueno y la batería dura mucho,2025-08-08,dummy,el hardware es muy bueno y la batería dura mucho,0,1,['battery'],2025-08-08
+81,Toshiba,Toshiba Sm-86,SmartCamera,149,3,El software tiene bugs frecuentes,2025-07-16,dummy,el software tiene bugs frecuentes,0,0,['software'],2025-07-16
+82,Google,Google Sm-63,SmartLock,149,3,La pantalla es muy brillante y no es muy buena para la vista,2025-05-10,dummy,la pantalla es muy brillante y no es muy buena para la vista,0,0,['screen'],2025-05-10
+83,Samsung,Samsung Sm-68,SmartDoorbell,999,4,El sonido es muy bueno y la batería dura mucho,2025-07-13,dummy,el sonido es muy bueno y la batería dura mucho,0,1,['battery'],2025-07-13
+84,Apple,Apple Sm-32,SmartCamera,199,2,El rendimiento es muy bajo y no es muy bueno,2025-03-27,dummy,el rendimiento es muy bajo y no es muy bueno,1,0,['performance'],2025-03-27
+85,Philips,Philips Sm-21,SmartTV,99,4,El precio es muy bueno y la batería dura mucho,2025-09-30,dummy,el precio es muy bueno y la batería dura mucho,0,1,['battery'],2025-09-30
+86,Sony,Sony Sm-29,SmartHome,699,1,El sonido es muy bajo y no es muy bueno,2025-02-25,dummy,el sonido es muy bajo y no es muy bueno,1,0,[],2025-02-25
+87,Panasonic,Panasonic Mo-71,Monitor,299,4,El sonido es muy bueno y la batería dura mucho,2025-05-21,dummy,el sonido es muy bueno y la batería dura mucho,0,1,['battery'],2025-05-21
+88,Sennheiser,Sennheiser Sm-36,SmartHome,299,3,"Construcción frágil, cruje al presionar",2025-03-18,dummy,"construcción frágil, cruje al presionar",0,0,['build'],2025-03-18
+89,Toshiba,Toshiba Sm-13,SmartSecurity,699,2,El software tiene bugs frecuentes,2025-07-26,dummy,el software tiene bugs frecuentes,1,0,['software'],2025-07-26
+90,Google,Google Sm-40,SmartLock,999,3,El sonido es muy bajo y no es muy bueno,2025-04-14,dummy,el sonido es muy bajo y no es muy bueno,0,0,[],2025-04-14
+91,Nintendo,Nintendo Sm-63,SmartTV,499,2,"Construcción frágil, cruje al presionar",2025-08-12,dummy,"construcción frágil, cruje al presionar",1,0,['build'],2025-08-12
+92,Sony,Sony La-43,Laptop,149,5,Pantalla nítida y colores vibrantes,2025-06-05,dummy,pantalla nítida y colores vibrantes,0,1,['screen'],2025-06-05
+93,JBL,JBL Sm-56,SmartLock,699,5,El diseño es muy bueno y la batería dura mucho,2025-09-14,dummy,el diseño es muy bueno y la batería dura mucho,0,1,['battery'],2025-09-14
+94,Samsung,Samsung Ke-81,Keyboard,149,1,"Construcción frágil, cruje al presionar",2025-04-06,dummy,"construcción frágil, cruje al presionar",1,0,['build'],2025-04-06
+95,Microsoft,Microsoft Sm-38,SmartCamera,199,4,Pantalla nítida y colores vibrantes,2025-05-29,dummy,pantalla nítida y colores vibrantes,0,1,['screen'],2025-05-29
+96,Sennheiser,Sennheiser Sm-78,SmartThermostat,199,4,El hardware es muy bueno y la batería dura mucho,2025-02-23,dummy,el hardware es muy bueno y la batería dura mucho,0,1,['battery'],2025-02-23
+97,LG,LG Ke-38,Keyboard,499,4,Pantalla nítida y colores vibrantes,2025-06-29,dummy,pantalla nítida y colores vibrantes,0,1,['screen'],2025-06-29
+98,Samsung,Samsung Sm-51,SmartDoorbell,399,5,Pantalla nítida y colores vibrantes,2025-02-11,dummy,pantalla nítida y colores vibrantes,0,1,['screen'],2025-02-11
+99,Samsung,Samsung La-38,Laptop,499,2,El software tiene bugs frecuentes,2025-05-09,dummy,el software tiene bugs frecuentes,1,0,['software'],2025-05-09
+100,Philips,Philips Sm-91,SmartSecurity,399,3,El sonido es muy bajo y no es muy bueno,2025-04-30,dummy,el sonido es muy bajo y no es muy bueno,0,0,[],2025-04-30
+101,HyperX,HyperX Ta-41,Tablet,499,5,El software es muy bueno y la batería dura mucho,2025-06-13,dummy,el software es muy bueno y la batería dura mucho,0,1,"['battery', 'software']",2025-06-13
+102,Lenovo,Lenovo La-21,Laptop,699,3,"Construcción frágil, cruje al presionar",2025-09-29,dummy,"construcción frágil, cruje al presionar",0,0,['build'],2025-09-29
+103,Panasonic,Panasonic Sm-25,Smartphone,149,4,Excelente batería y buen rendimiento,2025-03-13,dummy,excelente batería y buen rendimiento,0,1,"['battery', 'performance']",2025-03-13
+104,Philips,Philips Sm-89,SmartHome,699,2,"Construcción frágil, cruje al presionar",2025-08-13,dummy,"construcción frágil, cruje al presionar",1,0,['build'],2025-08-13
+105,Samsung,Samsung Sm-92,SmartThermostat,699,5,Pantalla nítida y colores vibrantes,2025-08-20,dummy,pantalla nítida y colores vibrantes,0,1,['screen'],2025-08-20
+106,HP,HP Sm-16,Smartwatch,399,2,"Construcción frágil, cruje al presionar",2025-09-11,dummy,"construcción frágil, cruje al presionar",1,0,['build'],2025-09-11
+107,LG,LG Sm-52,SmartThermostat,199,1,El sonido es muy bajo y no es muy bueno,2025-05-09,dummy,el sonido es muy bajo y no es muy bueno,1,0,[],2025-05-09
+108,Samsung,Samsung Sm-38,SmartHome,399,5,El rendimiento es muy bueno y la batería dura mucho,2025-08-29,dummy,el rendimiento es muy bueno y la batería dura mucho,0,1,"['battery', 'performance']",2025-08-29
+109,HP,HP Sm-31,SmartLock,299,3,"Construcción frágil, cruje al presionar",2025-10-07,dummy,"construcción frágil, cruje al presionar",0,0,['build'],2025-10-07
+110,Sennheiser,Sennheiser Ta-85,Tablet,499,5,El precio es muy bueno y la batería dura mucho,2025-04-06,dummy,el precio es muy bueno y la batería dura mucho,0,1,['battery'],2025-04-06
+111,Asus,Asus Sm-96,SmartCamera,149,4,Excelente batería y buen rendimiento,2025-06-01,dummy,excelente batería y buen rendimiento,0,1,"['battery', 'performance']",2025-06-01
+112,Sony,Sony Sm-61,SmartLock,299,4,El sonido es muy bueno y la batería dura mucho,2025-06-25,dummy,el sonido es muy bueno y la batería dura mucho,0,1,['battery'],2025-06-25
+113,Logitech,Logitech Sm-98,SmartThermostat,399,4,El software es muy bueno y la batería dura mucho,2025-08-31,dummy,el software es muy bueno y la batería dura mucho,0,1,"['battery', 'software']",2025-08-31
+114,Razer,Razer Sm-49,SmartLock,299,4,Excelente batería y buen rendimiento,2025-02-21,dummy,excelente batería y buen rendimiento,0,1,"['battery', 'performance']",2025-02-21
+115,LG,LG Sm-16,Smartwatch,399,5,El software es muy bueno y la batería dura mucho,2025-09-07,dummy,el software es muy bueno y la batería dura mucho,0,1,"['battery', 'software']",2025-09-07
+116,Asus,Asus Sm-99,SmartSecurity,199,2,El sonido es muy bajo y no es muy bueno,2025-05-26,dummy,el sonido es muy bajo y no es muy bueno,1,0,[],2025-05-26
+117,Toshiba,Toshiba Sm-19,SmartSecurity,399,3,El rendimiento es muy bajo y no es muy bueno,2025-10-04,dummy,el rendimiento es muy bajo y no es muy bueno,0,0,['performance'],2025-10-04
+118,Samsung,Samsung Sm-71,SmartLock,399,1,Se calienta y la batería dura poco,2025-09-06,dummy,se calienta y la batería dura poco,1,0,['battery'],2025-09-06
+119,Philips,Philips Sm-58,SmartLock,999,3,La pantalla es muy brillante y no es muy buena para la vista,2025-02-11,dummy,la pantalla es muy brillante y no es muy buena para la vista,0,0,['screen'],2025-02-11
+120,Toshiba,Toshiba Sm-29,SmartDoorbell,699,5,Relación precio calidad muy buena,2025-07-19,dummy,relación precio calidad muy buena,0,1,['build'],2025-07-19
+121,Dell,Dell Sm-97,SmartSecurity,149,4,El diseño es muy bueno y la batería dura mucho,2025-03-17,dummy,el diseño es muy bueno y la batería dura mucho,0,1,['battery'],2025-03-17
+122,Sennheiser,Sennheiser Sm-80,SmartLight,399,1,El rendimiento es muy bajo y no es muy bueno,2025-03-25,dummy,el rendimiento es muy bajo y no es muy bueno,1,0,['performance'],2025-03-25
+123,Asus,Asus Sm-87,SmartDoorbell,999,2,La pantalla es muy brillante y no es muy buena para la vista,2025-09-25,dummy,la pantalla es muy brillante y no es muy buena para la vista,1,0,['screen'],2025-09-25
+124,Samsung,Samsung Sm-11,SmartDoorbell,99,3,El software tiene bugs frecuentes,2025-07-15,dummy,el software tiene bugs frecuentes,0,0,['software'],2025-07-15
+125,Samsung,Samsung Sm-10,SmartLock,999,1,La pantalla es muy brillante y no es muy buena para la vista,2025-04-07,dummy,la pantalla es muy brillante y no es muy buena para la vista,1,0,['screen'],2025-04-07
+126,Google,Google Sm-52,SmartThermostat,199,3,El sonido es muy bajo y no es muy bueno,2025-06-13,dummy,el sonido es muy bajo y no es muy bueno,0,0,[],2025-06-13
+127,HyperX,HyperX Sm-18,SmartThermostat,199,1,La pantalla es muy brillante y no es muy buena para la vista,2025-03-08,dummy,la pantalla es muy brillante y no es muy buena para la vista,1,0,['screen'],2025-03-08
+128,LG,LG Ta-39,Tablet,199,1,"Construcción frágil, cruje al presionar",2025-09-06,dummy,"construcción frágil, cruje al presionar",1,0,['build'],2025-09-06
+129,Beats,Beats Sm-60,SmartSpeaker,999,5,El software es muy bueno y la batería dura mucho,2025-07-06,dummy,el software es muy bueno y la batería dura mucho,0,1,"['battery', 'software']",2025-07-06
+130,Razer,Razer Sm-40,SmartLight,149,2,La pantalla es muy brillante y no es muy buena para la vista,2025-05-18,dummy,la pantalla es muy brillante y no es muy buena para la vista,1,0,['screen'],2025-05-18
+131,Nintendo,Nintendo Sm-39,Smartwatch,699,4,El rendimiento es muy bueno y la batería dura mucho,2025-04-27,dummy,el rendimiento es muy bueno y la batería dura mucho,0,1,"['battery', 'performance']",2025-04-27
+132,Panasonic,Panasonic He-60,Headphones,499,2,El rendimiento es muy bajo y no es muy bueno,2025-05-31,dummy,el rendimiento es muy bajo y no es muy bueno,1,0,['performance'],2025-05-31
+133,Beats,Beats Sm-81,SmartThermostat,299,3,El rendimiento es muy bajo y no es muy bueno,2025-02-28,dummy,el rendimiento es muy bajo y no es muy bueno,0,0,['performance'],2025-02-28
+134,HyperX,HyperX Sm-90,SmartCamera,99,3,El software tiene bugs frecuentes,2025-07-26,dummy,el software tiene bugs frecuentes,0,0,['software'],2025-07-26
+135,Sony,Sony Sm-16,SmartDoorbell,699,3,El rendimiento es muy bajo y no es muy bueno,2025-07-02,dummy,el rendimiento es muy bajo y no es muy bueno,0,0,['performance'],2025-07-02
+136,LG,LG Sm-70,SmartSpeaker,199,3,"Construcción frágil, cruje al presionar",2025-05-28,dummy,"construcción frágil, cruje al presionar",0,0,['build'],2025-05-28
+137,HyperX,HyperX He-63,Headphones,149,2,La pantalla es muy brillante y no es muy buena para la vista,2025-05-20,dummy,la pantalla es muy brillante y no es muy buena para la vista,1,0,['screen'],2025-05-20
+138,Corsair,Corsair Sm-48,SmartSpeaker,299,4,El precio es muy bueno y la batería dura mucho,2025-06-16,dummy,el precio es muy bueno y la batería dura mucho,0,1,['battery'],2025-06-16
+139,LG,LG Sm-64,SmartSecurity,999,5,Relación precio calidad muy buena,2025-03-20,dummy,relación precio calidad muy buena,0,1,['build'],2025-03-20
+140,Microsoft,Microsoft Sm-40,Smartwatch,999,3,"Construcción frágil, cruje al presionar",2025-05-22,dummy,"construcción frágil, cruje al presionar",0,0,['build'],2025-05-22
+141,Lenovo,Lenovo Sm-73,SmartCamera,699,2,La pantalla es muy brillante y no es muy buena para la vista,2025-04-19,dummy,la pantalla es muy brillante y no es muy buena para la vista,1,0,['screen'],2025-04-19
+142,Samsung,Samsung Ta-38,Tablet,499,5,Pantalla nítida y colores vibrantes,2025-04-18,dummy,pantalla nítida y colores vibrantes,0,1,['screen'],2025-04-18
+143,Samsung,Samsung He-16,Headphones,99,1,Se calienta y la batería dura poco,2025-02-11,dummy,se calienta y la batería dura poco,1,0,['battery'],2025-02-11
+144,HyperX,HyperX Sm-26,SmartThermostat,99,4,El software es muy bueno y la batería dura mucho,2025-07-07,dummy,el software es muy bueno y la batería dura mucho,0,1,"['battery', 'software']",2025-07-07
+145,Sony,Sony Sm-14,SmartThermostat,199,3,El software tiene bugs frecuentes,2025-07-18,dummy,el software tiene bugs frecuentes,0,0,['software'],2025-07-18
+146,AMD,AMD Ke-96,Keyboard,199,4,El sonido es muy bueno y la batería dura mucho,2025-08-08,dummy,el sonido es muy bueno y la batería dura mucho,0,1,['battery'],2025-08-08
+147,Microsoft,Microsoft Sm-39,SmartDoorbell,499,4,El software es muy bueno y la batería dura mucho,2025-09-14,dummy,el software es muy bueno y la batería dura mucho,0,1,"['battery', 'software']",2025-09-14
+148,JBL,JBL He-35,Headphones,499,2,El rendimiento es muy bajo y no es muy bueno,2025-08-24,dummy,el rendimiento es muy bajo y no es muy bueno,1,0,['performance'],2025-08-24
+149,Samsung,Samsung Sm-61,Smartphone,149,3,La pantalla es muy brillante y no es muy buena para la vista,2025-04-28,dummy,la pantalla es muy brillante y no es muy buena para la vista,0,0,['screen'],2025-04-28
+150,Nvidia,Nvidia Sm-69,SmartDoorbell,499,2,La pantalla es muy brillante y no es muy buena para la vista,2025-08-15,dummy,la pantalla es muy brillante y no es muy buena para la vista,1,0,['screen'],2025-08-15
+151,Philips,Philips Sm-55,SmartSecurity,399,4,Excelente batería y buen rendimiento,2025-07-10,dummy,excelente batería y buen rendimiento,0,1,"['battery', 'performance']",2025-07-10
+152,Beats,Beats Sm-50,SmartThermostat,149,3,La pantalla es muy brillante y no es muy buena para la vista,2025-05-30,dummy,la pantalla es muy brillante y no es muy buena para la vista,0,0,['screen'],2025-05-30
+153,HP,HP He-95,Headphones,999,2,El rendimiento es muy bajo y no es muy bueno,2025-05-19,dummy,el rendimiento es muy bajo y no es muy bueno,1,0,['performance'],2025-05-19
+154,HP,HP Sm-76,Smartphone,399,1,El rendimiento es muy bajo y no es muy bueno,2025-05-23,dummy,el rendimiento es muy bajo y no es muy bueno,1,0,['performance'],2025-05-23
+155,Toshiba,Toshiba Sm-39,SmartDoorbell,699,4,Pantalla nítida y colores vibrantes,2025-10-06,dummy,pantalla nítida y colores vibrantes,0,1,['screen'],2025-10-06
+156,Google,Google Sm-11,Smartphone,149,1,"Construcción frágil, cruje al presionar",2025-05-09,dummy,"construcción frágil, cruje al presionar",1,0,['build'],2025-05-09
+157,JBL,JBL Sm-40,SmartDoorbell,399,1,Se calienta y la batería dura poco,2025-07-12,dummy,se calienta y la batería dura poco,1,0,['battery'],2025-07-12
+158,HP,HP Sm-71,SmartCamera,199,4,El precio es muy bueno y la batería dura mucho,2025-03-27,dummy,el precio es muy bueno y la batería dura mucho,0,1,['battery'],2025-03-27
+159,Microsoft,Microsoft Ta-85,Tablet,299,4,El diseño es muy bueno y la batería dura mucho,2025-08-28,dummy,el diseño es muy bueno y la batería dura mucho,0,1,['battery'],2025-08-28
+160,LG,LG Sm-33,SmartHome,699,4,Relación precio calidad muy buena,2025-09-29,dummy,relación precio calidad muy buena,0,1,['build'],2025-09-29
+161,HyperX,HyperX Sm-42,Smartphone,149,1,El rendimiento es muy bajo y no es muy bueno,2025-09-14,dummy,el rendimiento es muy bajo y no es muy bueno,1,0,['performance'],2025-09-14
+162,Corsair,Corsair He-94,Headphones,399,1,El rendimiento es muy bajo y no es muy bueno,2025-08-23,dummy,el rendimiento es muy bajo y no es muy bueno,1,0,['performance'],2025-08-23
+163,Acer,Acer Ta-77,Tablet,149,2,Se calienta y la batería dura poco,2025-05-28,dummy,se calienta y la batería dura poco,1,0,['battery'],2025-05-28
+164,Dell,Dell Sm-26,SmartThermostat,399,1,El rendimiento es muy bajo y no es muy bueno,2025-08-15,dummy,el rendimiento es muy bajo y no es muy bueno,1,0,['performance'],2025-08-15
+165,HyperX,HyperX Sm-71,Smartwatch,199,2,"Construcción frágil, cruje al presionar",2025-06-12,dummy,"construcción frágil, cruje al presionar",1,0,['build'],2025-06-12
+166,Toshiba,Toshiba Sm-11,SmartLight,149,5,El rendimiento es muy bueno y la batería dura mucho,2025-05-21,dummy,el rendimiento es muy bueno y la batería dura mucho,0,1,"['battery', 'performance']",2025-05-21
+167,Lenovo,Lenovo Sm-83,SmartThermostat,149,5,El hardware es muy bueno y la batería dura mucho,2025-06-18,dummy,el hardware es muy bueno y la batería dura mucho,0,1,['battery'],2025-06-18
+168,HP,HP Ke-15,Keyboard,299,2,"Construcción frágil, cruje al presionar",2025-08-22,dummy,"construcción frágil, cruje al presionar",1,0,['build'],2025-08-22
+169,Sony,Sony Sm-29,Smartphone,199,4,Excelente batería y buen rendimiento,2025-05-31,dummy,excelente batería y buen rendimiento,0,1,"['battery', 'performance']",2025-05-31
+170,JBL,JBL Sm-87,SmartTV,699,2,"Construcción frágil, cruje al presionar",2025-07-02,dummy,"construcción frágil, cruje al presionar",1,0,['build'],2025-07-02
+171,Samsung,Samsung Sm-29,SmartSecurity,699,3,El software tiene bugs frecuentes,2025-03-12,dummy,el software tiene bugs frecuentes,0,0,['software'],2025-03-12
+172,Toshiba,Toshiba Sm-31,SmartSecurity,299,4,El rendimiento es muy bueno y la batería dura mucho,2025-09-11,dummy,el rendimiento es muy bueno y la batería dura mucho,0,1,"['battery', 'performance']",2025-09-11
+173,Lenovo,Lenovo Sm-24,SmartLock,399,5,El hardware es muy bueno y la batería dura mucho,2025-07-21,dummy,el hardware es muy bueno y la batería dura mucho,0,1,['battery'],2025-07-21
+174,Intel,Intel Sm-15,SmartCamera,399,3,Se calienta y la batería dura poco,2025-03-03,dummy,se calienta y la batería dura poco,0,0,['battery'],2025-03-03
+175,Lenovo,Lenovo Sm-26,SmartDoorbell,499,5,El rendimiento es muy bueno y la batería dura mucho,2025-05-23,dummy,el rendimiento es muy bueno y la batería dura mucho,0,1,"['battery', 'performance']",2025-05-23
+176,Apple,Apple Sm-13,SmartCamera,199,1,El sonido es muy bajo y no es muy bueno,2025-04-16,dummy,el sonido es muy bajo y no es muy bueno,1,0,[],2025-04-16
+177,Nvidia,Nvidia Ke-50,Keyboard,199,2,El software tiene bugs frecuentes,2025-06-14,dummy,el software tiene bugs frecuentes,1,0,['software'],2025-06-14
+178,Bose,Bose Sm-88,SmartSecurity,299,2,Se calienta y la batería dura poco,2025-08-18,dummy,se calienta y la batería dura poco,1,0,['battery'],2025-08-18
+179,Beats,Beats Sm-27,Smartphone,399,2,El software tiene bugs frecuentes,2025-03-20,dummy,el software tiene bugs frecuentes,1,0,['software'],2025-03-20
+180,Philips,Philips Sm-76,SmartCamera,199,5,Excelente batería y buen rendimiento,2025-03-18,dummy,excelente batería y buen rendimiento,0,1,"['battery', 'performance']",2025-03-18
+181,Beats,Beats Sm-87,SmartThermostat,699,4,Pantalla nítida y colores vibrantes,2025-08-06,dummy,pantalla nítida y colores vibrantes,0,1,['screen'],2025-08-06
+182,Nintendo,Nintendo Sm-69,SmartCamera,99,2,"Construcción frágil, cruje al presionar",2025-09-24,dummy,"construcción frágil, cruje al presionar",1,0,['build'],2025-09-24
+183,LG,LG Sm-12,SmartSecurity,999,5,El rendimiento es muy bueno y la batería dura mucho,2025-09-23,dummy,el rendimiento es muy bueno y la batería dura mucho,0,1,"['battery', 'performance']",2025-09-23
+184,Toshiba,Toshiba Sm-48,Smartwatch,399,3,El software tiene bugs frecuentes,2025-03-11,dummy,el software tiene bugs frecuentes,0,0,['software'],2025-03-11
+185,Sennheiser,Sennheiser He-90,Headphones,199,3,El sonido es muy bajo y no es muy bueno,2025-07-08,dummy,el sonido es muy bajo y no es muy bueno,0,0,[],2025-07-08
+186,AMD,AMD Sm-57,SmartHome,149,5,Pantalla nítida y colores vibrantes,2025-05-18,dummy,pantalla nítida y colores vibrantes,0,1,['screen'],2025-05-18
+187,SteelSeries,SteelSeries Sm-53,SmartDoorbell,999,1,El software tiene bugs frecuentes,2025-04-01,dummy,el software tiene bugs frecuentes,1,0,['software'],2025-04-01
+188,Philips,Philips Mo-55,Monitor,999,4,El rendimiento es muy bueno y la batería dura mucho,2025-05-19,dummy,el rendimiento es muy bueno y la batería dura mucho,0,1,"['battery', 'performance']",2025-05-19
+189,Sennheiser,Sennheiser Sm-83,SmartLight,399,4,El precio es muy bueno y la batería dura mucho,2025-09-24,dummy,el precio es muy bueno y la batería dura mucho,0,1,['battery'],2025-09-24
+190,Apple,Apple Sm-68,SmartThermostat,399,1,El software tiene bugs frecuentes,2025-09-15,dummy,el software tiene bugs frecuentes,1,0,['software'],2025-09-15
+191,Google,Google Sm-88,SmartCamera,999,4,El software es muy bueno y la batería dura mucho,2025-08-25,dummy,el software es muy bueno y la batería dura mucho,0,1,"['battery', 'software']",2025-08-25
+192,Corsair,Corsair Sm-85,SmartLight,999,5,El diseño es muy bueno y la batería dura mucho,2025-06-09,dummy,el diseño es muy bueno y la batería dura mucho,0,1,['battery'],2025-06-09
+193,Beats,Beats Sm-91,SmartLock,199,3,El rendimiento es muy bajo y no es muy bueno,2025-06-03,dummy,el rendimiento es muy bajo y no es muy bueno,0,0,['performance'],2025-06-03
+194,Dell,Dell Sm-92,SmartDoorbell,699,1,"Construcción frágil, cruje al presionar",2025-08-20,dummy,"construcción frágil, cruje al presionar",1,0,['build'],2025-08-20
+195,Sony,Sony Sm-40,SmartCamera,399,4,El hardware es muy bueno y la batería dura mucho,2025-03-17,dummy,el hardware es muy bueno y la batería dura mucho,0,1,['battery'],2025-03-17
+196,Nvidia,Nvidia Sm-51,SmartCamera,499,2,"Construcción frágil, cruje al presionar",2025-06-14,dummy,"construcción frágil, cruje al presionar",1,0,['build'],2025-06-14
+197,Bose,Bose Sm-62,SmartSecurity,299,3,El sonido es muy bajo y no es muy bueno,2025-08-09,dummy,el sonido es muy bajo y no es muy bueno,0,0,[],2025-08-09
+198,Philips,Philips Sm-24,SmartSpeaker,299,1,"Construcción frágil, cruje al presionar",2025-03-13,dummy,"construcción frágil, cruje al presionar",1,0,['build'],2025-03-13
+199,HP,HP He-52,Headphones,399,2,Se calienta y la batería dura poco,2025-04-11,dummy,se calienta y la batería dura poco,1,0,['battery'],2025-04-11
+200,HP,HP Sm-62,SmartCamera,299,5,Relación precio calidad muy buena,2025-07-31,dummy,relación precio calidad muy buena,0,1,['build'],2025-07-31
+201,Bose,Bose Sm-34,Smartwatch,699,4,Pantalla nítida y colores vibrantes,2025-06-06,dummy,pantalla nítida y colores vibrantes,0,1,['screen'],2025-06-06
+202,Beats,Beats Sm-25,SmartDoorbell,299,3,El software tiene bugs frecuentes,2025-04-27,dummy,el software tiene bugs frecuentes,0,0,['software'],2025-04-27
+203,Nintendo,Nintendo Sm-85,SmartLock,149,2,El sonido es muy bajo y no es muy bueno,2025-09-12,dummy,el sonido es muy bajo y no es muy bueno,1,0,[],2025-09-12
+204,Toshiba,Toshiba Sm-42,SmartCamera,149,5,El precio es muy bueno y la batería dura mucho,2025-02-26,dummy,el precio es muy bueno y la batería dura mucho,0,1,['battery'],2025-02-26
+205,Razer,Razer Sm-16,SmartSecurity,399,5,Excelente batería y buen rendimiento,2025-07-25,dummy,excelente batería y buen rendimiento,0,1,"['battery', 'performance']",2025-07-25
+206,JBL,JBL Sm-58,SmartSecurity,699,1,Se calienta y la batería dura poco,2025-07-16,dummy,se calienta y la batería dura poco,1,0,['battery'],2025-07-16
+207,Dell,Dell He-47,Headphones,399,3,Se calienta y la batería dura poco,2025-02-14,dummy,se calienta y la batería dura poco,0,0,['battery'],2025-02-14
+208,Asus,Asus Mo-34,Monitor,399,1,Se calienta y la batería dura poco,2025-05-21,dummy,se calienta y la batería dura poco,1,0,['battery'],2025-05-21
+209,Acer,Acer Sm-31,SmartDoorbell,499,4,El precio es muy bueno y la batería dura mucho,2025-07-24,dummy,el precio es muy bueno y la batería dura mucho,0,1,['battery'],2025-07-24
+210,Nintendo,Nintendo Sm-80,SmartSecurity,399,1,El rendimiento es muy bajo y no es muy bueno,2025-07-27,dummy,el rendimiento es muy bajo y no es muy bueno,1,0,['performance'],2025-07-27
+211,Samsung,Samsung Sm-79,Smartwatch,99,3,La pantalla es muy brillante y no es muy buena para la vista,2025-04-12,dummy,la pantalla es muy brillante y no es muy buena para la vista,0,0,['screen'],2025-04-12
+212,AMD,AMD Mo-22,Monitor,199,2,Se calienta y la batería dura poco,2025-05-29,dummy,se calienta y la batería dura poco,1,0,['battery'],2025-05-29
+213,Lenovo,Lenovo Sm-50,SmartSecurity,699,3,Se calienta y la batería dura poco,2025-07-30,dummy,se calienta y la batería dura poco,0,0,['battery'],2025-07-30
+214,Sennheiser,Sennheiser Sm-28,Smartwatch,199,2,"Construcción frágil, cruje al presionar",2025-05-05,dummy,"construcción frágil, cruje al presionar",1,0,['build'],2025-05-05
+215,LG,LG Ke-26,Keyboard,699,3,Se calienta y la batería dura poco,2025-07-26,dummy,se calienta y la batería dura poco,0,0,['battery'],2025-07-26
+216,Acer,Acer Sm-65,SmartThermostat,699,2,La pantalla es muy brillante y no es muy buena para la vista,2025-06-05,dummy,la pantalla es muy brillante y no es muy buena para la vista,1,0,['screen'],2025-06-05
+217,Sony,Sony He-25,Headphones,699,4,El hardware es muy bueno y la batería dura mucho,2025-03-29,dummy,el hardware es muy bueno y la batería dura mucho,0,1,['battery'],2025-03-29
+218,Corsair,Corsair Sm-15,SmartLight,299,1,El rendimiento es muy bajo y no es muy bueno,2025-09-27,dummy,el rendimiento es muy bajo y no es muy bueno,1,0,['performance'],2025-09-27
+219,Apple,Apple Sm-95,Smartwatch,499,1,"Construcción frágil, cruje al presionar",2025-02-20,dummy,"construcción frágil, cruje al presionar",1,0,['build'],2025-02-20
+220,JBL,JBL Sm-72,SmartSecurity,299,5,El diseño es muy bueno y la batería dura mucho,2025-04-18,dummy,el diseño es muy bueno y la batería dura mucho,0,1,['battery'],2025-04-18
+221,Google,Google Sm-37,SmartLock,99,5,El rendimiento es muy bueno y la batería dura mucho,2025-09-16,dummy,el rendimiento es muy bueno y la batería dura mucho,0,1,"['battery', 'performance']",2025-09-16
+222,Toshiba,Toshiba Sm-25,Smartphone,99,5,El sonido es muy bueno y la batería dura mucho,2025-06-27,dummy,el sonido es muy bueno y la batería dura mucho,0,1,['battery'],2025-06-27
+223,Toshiba,Toshiba Sm-63,SmartSecurity,149,3,El rendimiento es muy bajo y no es muy bueno,2025-08-31,dummy,el rendimiento es muy bajo y no es muy bueno,0,0,['performance'],2025-08-31
+224,Apple,Apple Sm-40,SmartSecurity,699,3,Se calienta y la batería dura poco,2025-08-07,dummy,se calienta y la batería dura poco,0,0,['battery'],2025-08-07
+225,Bose,Bose Sm-11,SmartSpeaker,149,2,"Construcción frágil, cruje al presionar",2025-08-16,dummy,"construcción frágil, cruje al presionar",1,0,['build'],2025-08-16
+226,Sennheiser,Sennheiser He-59,Headphones,399,4,El hardware es muy bueno y la batería dura mucho,2025-06-14,dummy,el hardware es muy bueno y la batería dura mucho,0,1,['battery'],2025-06-14
+227,Philips,Philips Sm-71,SmartLight,199,4,Relación precio calidad muy buena,2025-04-12,dummy,relación precio calidad muy buena,0,1,['build'],2025-04-12
+228,Toshiba,Toshiba Sm-73,SmartLock,399,4,El hardware es muy bueno y la batería dura mucho,2025-03-25,dummy,el hardware es muy bueno y la batería dura mucho,0,1,['battery'],2025-03-25
+229,Intel,Intel Sm-22,SmartSecurity,699,2,El sonido es muy bajo y no es muy bueno,2025-10-05,dummy,el sonido es muy bajo y no es muy bueno,1,0,[],2025-10-05
+230,Sennheiser,Sennheiser Sm-33,SmartDoorbell,149,1,La pantalla es muy brillante y no es muy buena para la vista,2025-10-04,dummy,la pantalla es muy brillante y no es muy buena para la vista,1,0,['screen'],2025-10-04
+231,Razer,Razer Sm-62,SmartLight,699,3,El rendimiento es muy bajo y no es muy bueno,2025-07-19,dummy,el rendimiento es muy bajo y no es muy bueno,0,0,['performance'],2025-07-19
+232,Nvidia,Nvidia La-69,Laptop,199,1,El sonido es muy bajo y no es muy bueno,2025-02-14,dummy,el sonido es muy bajo y no es muy bueno,1,0,[],2025-02-14
+233,Philips,Philips Sm-34,Smartwatch,299,1,El rendimiento es muy bajo y no es muy bueno,2025-05-16,dummy,el rendimiento es muy bajo y no es muy bueno,1,0,['performance'],2025-05-16
+234,Philips,Philips Mo-84,Monitor,99,1,La pantalla es muy brillante y no es muy buena para la vista,2025-03-15,dummy,la pantalla es muy brillante y no es muy buena para la vista,1,0,['screen'],2025-03-15
+235,Panasonic,Panasonic Sm-59,Smartwatch,399,2,El software tiene bugs frecuentes,2025-05-02,dummy,el software tiene bugs frecuentes,1,0,['software'],2025-05-02
+236,Beats,Beats Sm-62,SmartLight,399,1,"Construcción frágil, cruje al presionar",2025-04-04,dummy,"construcción frágil, cruje al presionar",1,0,['build'],2025-04-04
+237,Logitech,Logitech Sm-29,SmartThermostat,199,3,La pantalla es muy brillante y no es muy buena para la vista,2025-03-22,dummy,la pantalla es muy brillante y no es muy buena para la vista,0,0,['screen'],2025-03-22
+238,Samsung,Samsung Sm-31,SmartLock,299,4,Excelente batería y buen rendimiento,2025-10-07,dummy,excelente batería y buen rendimiento,0,1,"['battery', 'performance']",2025-10-07
+239,Samsung,Samsung Sm-63,SmartLight,499,4,Pantalla nítida y colores vibrantes,2025-02-10,dummy,pantalla nítida y colores vibrantes,0,1,['screen'],2025-02-10
+240,Beats,Beats Sm-50,SmartLock,499,5,El sonido es muy bueno y la batería dura mucho,2025-06-16,dummy,el sonido es muy bueno y la batería dura mucho,0,1,['battery'],2025-06-16
+241,Samsung,Samsung Sm-64,SmartCamera,149,1,El software tiene bugs frecuentes,2025-10-05,dummy,el software tiene bugs frecuentes,1,0,['software'],2025-10-05
+242,Philips,Philips Sm-21,SmartHome,149,5,Relación precio calidad muy buena,2025-04-01,dummy,relación precio calidad muy buena,0,1,['build'],2025-04-01
+243,AMD,AMD Sm-17,SmartSecurity,199,2,El sonido es muy bajo y no es muy bueno,2025-05-31,dummy,el sonido es muy bajo y no es muy bueno,1,0,[],2025-05-31
+244,Apple,Apple Sm-53,SmartThermostat,399,1,La pantalla es muy brillante y no es muy buena para la vista,2025-06-29,dummy,la pantalla es muy brillante y no es muy buena para la vista,1,0,['screen'],2025-06-29
+245,Panasonic,Panasonic Sm-30,SmartThermostat,199,3,El sonido es muy bajo y no es muy bueno,2025-05-13,dummy,el sonido es muy bajo y no es muy bueno,0,0,[],2025-05-13
+246,Intel,Intel Sm-70,SmartDoorbell,699,1,El sonido es muy bajo y no es muy bueno,2025-09-06,dummy,el sonido es muy bajo y no es muy bueno,1,0,[],2025-09-06
+247,Beats,Beats Sm-59,SmartTV,99,5,Relación precio calidad muy buena,2025-06-12,dummy,relación precio calidad muy buena,0,1,['build'],2025-06-12
+248,Microsoft,Microsoft Sm-73,SmartCamera,299,2,El software tiene bugs frecuentes,2025-02-20,dummy,el software tiene bugs frecuentes,1,0,['software'],2025-02-20
+249,Sennheiser,Sennheiser Sm-38,SmartThermostat,399,2,La pantalla es muy brillante y no es muy buena para la vista,2025-09-09,dummy,la pantalla es muy brillante y no es muy buena para la vista,1,0,['screen'],2025-09-09
+250,Bose,Bose Sm-18,Smartwatch,199,5,El sonido es muy bueno y la batería dura mucho,2025-05-28,dummy,el sonido es muy bueno y la batería dura mucho,0,1,['battery'],2025-05-28
+251,HP,HP Ke-27,Keyboard,299,1,El sonido es muy bajo y no es muy bueno,2025-03-25,dummy,el sonido es muy bajo y no es muy bueno,1,0,[],2025-03-25
+252,Bose,Bose Sm-63,SmartThermostat,699,4,Pantalla nítida y colores vibrantes,2025-09-19,dummy,pantalla nítida y colores vibrantes,0,1,['screen'],2025-09-19
+253,Logitech,Logitech Sm-50,SmartSecurity,149,1,El sonido es muy bajo y no es muy bueno,2025-07-24,dummy,el sonido es muy bajo y no es muy bueno,1,0,[],2025-07-24
+254,SteelSeries,SteelSeries Sm-93,SmartHome,399,1,El rendimiento es muy bajo y no es muy bueno,2025-09-20,dummy,el rendimiento es muy bajo y no es muy bueno,1,0,['performance'],2025-09-20
+255,Lenovo,Lenovo Ke-79,Keyboard,499,4,Pantalla nítida y colores vibrantes,2025-07-11,dummy,pantalla nítida y colores vibrantes,0,1,['screen'],2025-07-11
+256,Bose,Bose La-90,Laptop,499,2,El rendimiento es muy bajo y no es muy bueno,2025-09-04,dummy,el rendimiento es muy bajo y no es muy bueno,1,0,['performance'],2025-09-04
+257,Microsoft,Microsoft Ta-11,Tablet,499,5,El sonido es muy bueno y la batería dura mucho,2025-05-24,dummy,el sonido es muy bueno y la batería dura mucho,0,1,['battery'],2025-05-24
+258,Microsoft,Microsoft Sm-40,SmartThermostat,399,1,"Construcción frágil, cruje al presionar",2025-09-03,dummy,"construcción frágil, cruje al presionar",1,0,['build'],2025-09-03
+259,HP,HP Sm-72,SmartDoorbell,699,5,Pantalla nítida y colores vibrantes,2025-04-24,dummy,pantalla nítida y colores vibrantes,0,1,['screen'],2025-04-24
+260,Nvidia,Nvidia Sm-47,SmartLock,499,1,El sonido es muy bajo y no es muy bueno,2025-08-16,dummy,el sonido es muy bajo y no es muy bueno,1,0,[],2025-08-16
+261,Asus,Asus Sm-66,SmartDoorbell,299,5,El rendimiento es muy bueno y la batería dura mucho,2025-03-02,dummy,el rendimiento es muy bueno y la batería dura mucho,0,1,"['battery', 'performance']",2025-03-02
+262,Toshiba,Toshiba Sm-27,SmartLight,399,2,La pantalla es muy brillante y no es muy buena para la vista,2025-02-11,dummy,la pantalla es muy brillante y no es muy buena para la vista,1,0,['screen'],2025-02-11
+263,Nvidia,Nvidia Ke-58,Keyboard,99,1,"Construcción frágil, cruje al presionar",2025-03-29,dummy,"construcción frágil, cruje al presionar",1,0,['build'],2025-03-29
+264,Logitech,Logitech La-31,Laptop,699,1,"Construcción frágil, cruje al presionar",2025-05-10,dummy,"construcción frágil, cruje al presionar",1,0,['build'],2025-05-10
+265,Sennheiser,Sennheiser Mo-70,Monitor,149,3,El rendimiento es muy bajo y no es muy bueno,2025-05-27,dummy,el rendimiento es muy bajo y no es muy bueno,0,0,['performance'],2025-05-27
+266,Intel,Intel Sm-90,SmartCamera,149,2,El rendimiento es muy bajo y no es muy bueno,2025-03-12,dummy,el rendimiento es muy bajo y no es muy bueno,1,0,['performance'],2025-03-12
+267,Lenovo,Lenovo Ta-44,Tablet,699,4,El rendimiento es muy bueno y la batería dura mucho,2025-06-21,dummy,el rendimiento es muy bueno y la batería dura mucho,0,1,"['battery', 'performance']",2025-06-21
+268,Razer,Razer Ke-96,Keyboard,999,3,"Construcción frágil, cruje al presionar",2025-05-13,dummy,"construcción frágil, cruje al presionar",0,0,['build'],2025-05-13
+269,Samsung,Samsung Ta-38,Tablet,999,4,El diseño es muy bueno y la batería dura mucho,2025-09-04,dummy,el diseño es muy bueno y la batería dura mucho,0,1,['battery'],2025-09-04
+270,Philips,Philips La-97,Laptop,999,1,Se calienta y la batería dura poco,2025-09-26,dummy,se calienta y la batería dura poco,1,0,['battery'],2025-09-26
+271,JBL,JBL Sm-32,SmartLight,499,2,La pantalla es muy brillante y no es muy buena para la vista,2025-04-11,dummy,la pantalla es muy brillante y no es muy buena para la vista,1,0,['screen'],2025-04-11
+272,Dell,Dell Sm-48,SmartLight,299,4,El hardware es muy bueno y la batería dura mucho,2025-02-17,dummy,el hardware es muy bueno y la batería dura mucho,0,1,['battery'],2025-02-17
+273,LG,LG Sm-85,SmartCamera,999,3,El sonido es muy bajo y no es muy bueno,2025-03-02,dummy,el sonido es muy bajo y no es muy bueno,0,0,[],2025-03-02
+274,AMD,AMD La-86,Laptop,699,2,La pantalla es muy brillante y no es muy buena para la vista,2025-06-18,dummy,la pantalla es muy brillante y no es muy buena para la vista,1,0,['screen'],2025-06-18
+275,Sony,Sony Sm-35,SmartSecurity,99,5,El precio es muy bueno y la batería dura mucho,2025-02-17,dummy,el precio es muy bueno y la batería dura mucho,0,1,['battery'],2025-02-17
+276,Bose,Bose La-49,Laptop,999,3,La pantalla es muy brillante y no es muy buena para la vista,2025-09-08,dummy,la pantalla es muy brillante y no es muy buena para la vista,0,0,['screen'],2025-09-08
+277,Nintendo,Nintendo Sm-64,SmartLock,149,1,Se calienta y la batería dura poco,2025-03-13,dummy,se calienta y la batería dura poco,1,0,['battery'],2025-03-13
+278,LG,LG Sm-49,SmartLight,499,4,El rendimiento es muy bueno y la batería dura mucho,2025-09-18,dummy,el rendimiento es muy bueno y la batería dura mucho,0,1,"['battery', 'performance']",2025-09-18
+279,LG,LG Sm-46,SmartLock,999,2,La pantalla es muy brillante y no es muy buena para la vista,2025-07-09,dummy,la pantalla es muy brillante y no es muy buena para la vista,1,0,['screen'],2025-07-09
+280,Toshiba,Toshiba Sm-65,SmartHome,99,1,El rendimiento es muy bajo y no es muy bueno,2025-04-13,dummy,el rendimiento es muy bajo y no es muy bueno,1,0,['performance'],2025-04-13
+281,Lenovo,Lenovo Sm-34,SmartLock,399,3,El software tiene bugs frecuentes,2025-02-13,dummy,el software tiene bugs frecuentes,0,0,['software'],2025-02-13
+282,Microsoft,Microsoft Ke-49,Keyboard,149,3,El rendimiento es muy bajo y no es muy bueno,2025-04-15,dummy,el rendimiento es muy bajo y no es muy bueno,0,0,['performance'],2025-04-15
+283,Razer,Razer Sm-89,Smartwatch,199,2,El software tiene bugs frecuentes,2025-09-29,dummy,el software tiene bugs frecuentes,1,0,['software'],2025-09-29
+284,Apple,Apple Sm-17,SmartLock,999,1,"Construcción frágil, cruje al presionar",2025-09-29,dummy,"construcción frágil, cruje al presionar",1,0,['build'],2025-09-29
+285,Samsung,Samsung Sm-74,SmartCamera,399,2,El sonido es muy bajo y no es muy bueno,2025-03-04,dummy,el sonido es muy bajo y no es muy bueno,1,0,[],2025-03-04
+286,Google,Google La-23,Laptop,99,4,Pantalla nítida y colores vibrantes,2025-03-11,dummy,pantalla nítida y colores vibrantes,0,1,['screen'],2025-03-11
+287,Acer,Acer Ta-45,Tablet,149,2,El software tiene bugs frecuentes,2025-10-07,dummy,el software tiene bugs frecuentes,1,0,['software'],2025-10-07
+288,JBL,JBL Sm-98,SmartDoorbell,399,5,El hardware es muy bueno y la batería dura mucho,2025-09-18,dummy,el hardware es muy bueno y la batería dura mucho,0,1,['battery'],2025-09-18
+289,Sony,Sony Sm-73,SmartLock,149,4,El hardware es muy bueno y la batería dura mucho,2025-09-18,dummy,el hardware es muy bueno y la batería dura mucho,0,1,['battery'],2025-09-18
+290,Sennheiser,Sennheiser Sm-66,SmartLock,299,3,El software tiene bugs frecuentes,2025-02-20,dummy,el software tiene bugs frecuentes,0,0,['software'],2025-02-20
+291,AMD,AMD Sm-96,SmartLight,999,1,"Construcción frágil, cruje al presionar",2025-02-17,dummy,"construcción frágil, cruje al presionar",1,0,['build'],2025-02-17
+292,Sony,Sony Sm-59,SmartDoorbell,99,1,"Construcción frágil, cruje al presionar",2025-07-26,dummy,"construcción frágil, cruje al presionar",1,0,['build'],2025-07-26
+293,Bose,Bose La-36,Laptop,999,2,El software tiene bugs frecuentes,2025-03-17,dummy,el software tiene bugs frecuentes,1,0,['software'],2025-03-17
+294,Sony,Sony Sm-74,Smartphone,499,3,La pantalla es muy brillante y no es muy buena para la vista,2025-04-19,dummy,la pantalla es muy brillante y no es muy buena para la vista,0,0,['screen'],2025-04-19
+295,HP,HP Ke-43,Keyboard,499,5,El hardware es muy bueno y la batería dura mucho,2025-08-30,dummy,el hardware es muy bueno y la batería dura mucho,0,1,['battery'],2025-08-30
+296,Panasonic,Panasonic Sm-19,SmartLock,699,2,El sonido es muy bajo y no es muy bueno,2025-09-20,dummy,el sonido es muy bajo y no es muy bueno,1,0,[],2025-09-20
+297,Philips,Philips Sm-31,SmartTV,99,4,El rendimiento es muy bueno y la batería dura mucho,2025-04-03,dummy,el rendimiento es muy bueno y la batería dura mucho,0,1,"['battery', 'performance']",2025-04-03
+298,Nintendo,Nintendo Sm-67,Smartphone,149,2,Se calienta y la batería dura poco,2025-05-28,dummy,se calienta y la batería dura poco,1,0,['battery'],2025-05-28
+299,Lenovo,Lenovo Sm-93,SmartDoorbell,699,1,La pantalla es muy brillante y no es muy buena para la vista,2025-08-01,dummy,la pantalla es muy brillante y no es muy buena para la vista,1,0,['screen'],2025-08-01
+300,AMD,AMD Sm-36,SmartThermostat,99,5,Relación precio calidad muy buena,2025-08-01,dummy,relación precio calidad muy buena,0,1,['build'],2025-08-01
+301,Philips,Philips Sm-39,SmartDoorbell,149,3,El software tiene bugs frecuentes,2025-07-01,dummy,el software tiene bugs frecuentes,0,0,['software'],2025-07-01
+302,Lenovo,Lenovo La-44,Laptop,999,4,Excelente batería y buen rendimiento,2025-04-26,dummy,excelente batería y buen rendimiento,0,1,"['battery', 'performance']",2025-04-26
+303,Bose,Bose Sm-51,SmartDoorbell,199,5,El sonido es muy bueno y la batería dura mucho,2025-04-12,dummy,el sonido es muy bueno y la batería dura mucho,0,1,['battery'],2025-04-12
+304,Acer,Acer Sm-33,SmartThermostat,99,1,Se calienta y la batería dura poco,2025-03-26,dummy,se calienta y la batería dura poco,1,0,['battery'],2025-03-26
+305,Bose,Bose La-57,Laptop,399,5,El hardware es muy bueno y la batería dura mucho,2025-08-16,dummy,el hardware es muy bueno y la batería dura mucho,0,1,['battery'],2025-08-16
+306,Samsung,Samsung Sm-35,SmartSecurity,99,4,El rendimiento es muy bueno y la batería dura mucho,2025-04-03,dummy,el rendimiento es muy bueno y la batería dura mucho,0,1,"['battery', 'performance']",2025-04-03
+307,Logitech,Logitech Sm-58,SmartDoorbell,299,3,El sonido es muy bajo y no es muy bueno,2025-09-08,dummy,el sonido es muy bajo y no es muy bueno,0,0,[],2025-09-08
+308,Nintendo,Nintendo Ta-30,Tablet,499,5,El diseño es muy bueno y la batería dura mucho,2025-06-26,dummy,el diseño es muy bueno y la batería dura mucho,0,1,['battery'],2025-06-26
+309,Toshiba,Toshiba Sm-65,SmartLight,99,4,El precio es muy bueno y la batería dura mucho,2025-09-24,dummy,el precio es muy bueno y la batería dura mucho,0,1,['battery'],2025-09-24
+310,HyperX,HyperX Sm-62,SmartThermostat,999,3,"Construcción frágil, cruje al presionar",2025-09-21,dummy,"construcción frágil, cruje al presionar",0,0,['build'],2025-09-21
+311,Bose,Bose Mo-64,Monitor,99,3,La pantalla es muy brillante y no es muy buena para la vista,2025-03-05,dummy,la pantalla es muy brillante y no es muy buena para la vista,0,0,['screen'],2025-03-05
+312,Samsung,Samsung Sm-55,SmartSecurity,999,5,El software es muy bueno y la batería dura mucho,2025-08-08,dummy,el software es muy bueno y la batería dura mucho,0,1,"['battery', 'software']",2025-08-08
+313,Lenovo,Lenovo Sm-19,SmartTV,399,2,El sonido es muy bajo y no es muy bueno,2025-02-26,dummy,el sonido es muy bajo y no es muy bueno,1,0,[],2025-02-26
+314,Acer,Acer Sm-49,SmartDoorbell,999,5,Relación precio calidad muy buena,2025-04-18,dummy,relación precio calidad muy buena,0,1,['build'],2025-04-18
+315,Beats,Beats Sm-12,SmartLight,499,4,El diseño es muy bueno y la batería dura mucho,2025-08-10,dummy,el diseño es muy bueno y la batería dura mucho,0,1,['battery'],2025-08-10
+316,Corsair,Corsair Sm-91,SmartThermostat,149,5,El rendimiento es muy bueno y la batería dura mucho,2025-02-19,dummy,el rendimiento es muy bueno y la batería dura mucho,0,1,"['battery', 'performance']",2025-02-19
+317,Corsair,Corsair Sm-63,SmartCamera,149,1,"Construcción frágil, cruje al presionar",2025-04-01,dummy,"construcción frágil, cruje al presionar",1,0,['build'],2025-04-01
+318,Asus,Asus Sm-55,SmartThermostat,399,3,El sonido es muy bajo y no es muy bueno,2025-07-15,dummy,el sonido es muy bajo y no es muy bueno,0,0,[],2025-07-15
+319,JBL,JBL Sm-50,SmartLight,399,1,"Construcción frágil, cruje al presionar",2025-09-27,dummy,"construcción frágil, cruje al presionar",1,0,['build'],2025-09-27
+320,Toshiba,Toshiba Sm-99,SmartLock,99,5,El diseño es muy bueno y la batería dura mucho,2025-09-01,dummy,el diseño es muy bueno y la batería dura mucho,0,1,['battery'],2025-09-01
+321,JBL,JBL Sm-66,SmartLock,99,4,El rendimiento es muy bueno y la batería dura mucho,2025-09-19,dummy,el rendimiento es muy bueno y la batería dura mucho,0,1,"['battery', 'performance']",2025-09-19
+322,Toshiba,Toshiba He-95,Headphones,149,4,El sonido es muy bueno y la batería dura mucho,2025-02-16,dummy,el sonido es muy bueno y la batería dura mucho,0,1,['battery'],2025-02-16
+323,Razer,Razer Sm-82,SmartCamera,149,3,Se calienta y la batería dura poco,2025-03-17,dummy,se calienta y la batería dura poco,0,0,['battery'],2025-03-17
+324,Philips,Philips Ta-99,Tablet,499,1,Se calienta y la batería dura poco,2025-08-03,dummy,se calienta y la batería dura poco,1,0,['battery'],2025-08-03
+325,Sony,Sony Sm-74,SmartCamera,399,3,El rendimiento es muy bajo y no es muy bueno,2025-04-04,dummy,el rendimiento es muy bajo y no es muy bueno,0,0,['performance'],2025-04-04
+326,Philips,Philips Ta-33,Tablet,499,1,La pantalla es muy brillante y no es muy buena para la vista,2025-05-06,dummy,la pantalla es muy brillante y no es muy buena para la vista,1,0,['screen'],2025-05-06
+327,Panasonic,Panasonic Sm-24,SmartSecurity,499,4,El precio es muy bueno y la batería dura mucho,2025-03-14,dummy,el precio es muy bueno y la batería dura mucho,0,1,['battery'],2025-03-14
+328,Apple,Apple Sm-44,SmartSecurity,149,4,El hardware es muy bueno y la batería dura mucho,2025-03-27,dummy,el hardware es muy bueno y la batería dura mucho,0,1,['battery'],2025-03-27
+329,AMD,AMD Sm-58,SmartDoorbell,399,5,El diseño es muy bueno y la batería dura mucho,2025-03-19,dummy,el diseño es muy bueno y la batería dura mucho,0,1,['battery'],2025-03-19
+330,Bose,Bose Sm-61,SmartThermostat,299,5,El precio es muy bueno y la batería dura mucho,2025-04-27,dummy,el precio es muy bueno y la batería dura mucho,0,1,['battery'],2025-04-27
+331,Nvidia,Nvidia He-38,Headphones,99,1,Se calienta y la batería dura poco,2025-09-12,dummy,se calienta y la batería dura poco,1,0,['battery'],2025-09-12
+332,Lenovo,Lenovo Sm-36,SmartLock,999,2,El rendimiento es muy bajo y no es muy bueno,2025-09-27,dummy,el rendimiento es muy bajo y no es muy bueno,1,0,['performance'],2025-09-27
+333,Beats,Beats Sm-35,SmartDoorbell,999,1,El software tiene bugs frecuentes,2025-03-17,dummy,el software tiene bugs frecuentes,1,0,['software'],2025-03-17
+334,Samsung,Samsung Mo-28,Monitor,399,2,El software tiene bugs frecuentes,2025-05-27,dummy,el software tiene bugs frecuentes,1,0,['software'],2025-05-27
+335,Acer,Acer Sm-18,SmartCamera,199,1,El sonido es muy bajo y no es muy bueno,2025-09-14,dummy,el sonido es muy bajo y no es muy bueno,1,0,[],2025-09-14
+336,Beats,Beats Sm-58,SmartDoorbell,699,4,El rendimiento es muy bueno y la batería dura mucho,2025-02-26,dummy,el rendimiento es muy bueno y la batería dura mucho,0,1,"['battery', 'performance']",2025-02-26
+337,Beats,Beats Sm-78,SmartLock,499,4,Relación precio calidad muy buena,2025-04-28,dummy,relación precio calidad muy buena,0,1,['build'],2025-04-28
+338,Sony,Sony La-30,Laptop,999,3,El rendimiento es muy bajo y no es muy bueno,2025-09-01,dummy,el rendimiento es muy bajo y no es muy bueno,0,0,['performance'],2025-09-01
+339,HP,HP Sm-65,Smartwatch,99,3,El sonido es muy bajo y no es muy bueno,2025-08-17,dummy,el sonido es muy bajo y no es muy bueno,0,0,[],2025-08-17
+340,JBL,JBL Sm-10,Smartwatch,299,1,Se calienta y la batería dura poco,2025-04-29,dummy,se calienta y la batería dura poco,1,0,['battery'],2025-04-29
+341,Dell,Dell Sm-40,SmartDoorbell,699,5,El sonido es muy bueno y la batería dura mucho,2025-04-28,dummy,el sonido es muy bueno y la batería dura mucho,0,1,['battery'],2025-04-28
+342,Logitech,Logitech Sm-50,SmartCamera,299,1,Se calienta y la batería dura poco,2025-09-27,dummy,se calienta y la batería dura poco,1,0,['battery'],2025-09-27
+343,Google,Google Sm-80,SmartSpeaker,699,3,Se calienta y la batería dura poco,2025-04-10,dummy,se calienta y la batería dura poco,0,0,['battery'],2025-04-10
+344,Microsoft,Microsoft Ke-25,Keyboard,699,3,El sonido es muy bajo y no es muy bueno,2025-03-19,dummy,el sonido es muy bajo y no es muy bueno,0,0,[],2025-03-19
+345,Sennheiser,Sennheiser La-21,Laptop,99,3,La pantalla es muy brillante y no es muy buena para la vista,2025-02-19,dummy,la pantalla es muy brillante y no es muy buena para la vista,0,0,['screen'],2025-02-19
+346,JBL,JBL Sm-15,SmartLock,499,2,"Construcción frágil, cruje al presionar",2025-03-19,dummy,"construcción frágil, cruje al presionar",1,0,['build'],2025-03-19
+347,Philips,Philips Sm-88,SmartThermostat,699,4,Excelente batería y buen rendimiento,2025-08-22,dummy,excelente batería y buen rendimiento,0,1,"['battery', 'performance']",2025-08-22
+348,Beats,Beats Sm-67,SmartSecurity,149,5,El diseño es muy bueno y la batería dura mucho,2025-03-22,dummy,el diseño es muy bueno y la batería dura mucho,0,1,['battery'],2025-03-22
+349,JBL,JBL Sm-88,SmartSecurity,149,2,El rendimiento es muy bajo y no es muy bueno,2025-08-01,dummy,el rendimiento es muy bajo y no es muy bueno,1,0,['performance'],2025-08-01
+350,Asus,Asus Sm-35,SmartLight,199,2,El rendimiento es muy bajo y no es muy bueno,2025-03-13,dummy,el rendimiento es muy bajo y no es muy bueno,1,0,['performance'],2025-03-13
+351,Asus,Asus Sm-73,SmartDoorbell,299,5,Excelente batería y buen rendimiento,2025-05-21,dummy,excelente batería y buen rendimiento,0,1,"['battery', 'performance']",2025-05-21
+352,Sony,Sony Sm-67,SmartDoorbell,299,1,Se calienta y la batería dura poco,2025-09-01,dummy,se calienta y la batería dura poco,1,0,['battery'],2025-09-01
+353,Bose,Bose Mo-41,Monitor,99,5,El sonido es muy bueno y la batería dura mucho,2025-06-26,dummy,el sonido es muy bueno y la batería dura mucho,0,1,['battery'],2025-06-26
+354,Nvidia,Nvidia Sm-82,SmartThermostat,699,3,Se calienta y la batería dura poco,2025-02-11,dummy,se calienta y la batería dura poco,0,0,['battery'],2025-02-11
+355,Logitech,Logitech Sm-73,SmartDoorbell,299,3,"Construcción frágil, cruje al presionar",2025-09-05,dummy,"construcción frágil, cruje al presionar",0,0,['build'],2025-09-05
+356,Toshiba,Toshiba Sm-45,SmartTV,99,1,El rendimiento es muy bajo y no es muy bueno,2025-08-31,dummy,el rendimiento es muy bajo y no es muy bueno,1,0,['performance'],2025-08-31
+357,Lenovo,Lenovo Sm-86,SmartThermostat,499,4,El rendimiento es muy bueno y la batería dura mucho,2025-08-17,dummy,el rendimiento es muy bueno y la batería dura mucho,0,1,"['battery', 'performance']",2025-08-17
+358,Nintendo,Nintendo Sm-84,SmartLock,199,1,La pantalla es muy brillante y no es muy buena para la vista,2025-04-19,dummy,la pantalla es muy brillante y no es muy buena para la vista,1,0,['screen'],2025-04-19
+359,Nvidia,Nvidia Sm-70,SmartThermostat,299,1,El software tiene bugs frecuentes,2025-05-30,dummy,el software tiene bugs frecuentes,1,0,['software'],2025-05-30
+360,Nvidia,Nvidia Sm-74,SmartCamera,699,5,Relación precio calidad muy buena,2025-09-17,dummy,relación precio calidad muy buena,0,1,['build'],2025-09-17
+361,Philips,Philips Sm-75,SmartLock,699,1,La pantalla es muy brillante y no es muy buena para la vista,2025-08-19,dummy,la pantalla es muy brillante y no es muy buena para la vista,1,0,['screen'],2025-08-19
+362,Nvidia,Nvidia Sm-78,SmartSecurity,199,1,La pantalla es muy brillante y no es muy buena para la vista,2025-07-19,dummy,la pantalla es muy brillante y no es muy buena para la vista,1,0,['screen'],2025-07-19
+363,Bose,Bose Sm-64,SmartLock,399,3,Se calienta y la batería dura poco,2025-06-03,dummy,se calienta y la batería dura poco,0,0,['battery'],2025-06-03
+364,Panasonic,Panasonic Sm-63,SmartTV,199,3,"Construcción frágil, cruje al presionar",2025-05-19,dummy,"construcción frágil, cruje al presionar",0,0,['build'],2025-05-19
+365,Panasonic,Panasonic He-14,Headphones,199,2,El software tiene bugs frecuentes,2025-09-11,dummy,el software tiene bugs frecuentes,1,0,['software'],2025-09-11
+366,Asus,Asus Sm-13,SmartSpeaker,99,2,El software tiene bugs frecuentes,2025-07-29,dummy,el software tiene bugs frecuentes,1,0,['software'],2025-07-29
+367,Samsung,Samsung Sm-45,SmartCamera,199,5,El rendimiento es muy bueno y la batería dura mucho,2025-09-29,dummy,el rendimiento es muy bueno y la batería dura mucho,0,1,"['battery', 'performance']",2025-09-29
+368,Lenovo,Lenovo Mo-25,Monitor,499,4,El hardware es muy bueno y la batería dura mucho,2025-09-22,dummy,el hardware es muy bueno y la batería dura mucho,0,1,['battery'],2025-09-22
+369,Logitech,Logitech Sm-72,SmartHome,299,5,Excelente batería y buen rendimiento,2025-05-04,dummy,excelente batería y buen rendimiento,0,1,"['battery', 'performance']",2025-05-04
+370,Beats,Beats Mo-84,Monitor,399,3,El rendimiento es muy bajo y no es muy bueno,2025-08-21,dummy,el rendimiento es muy bajo y no es muy bueno,0,0,['performance'],2025-08-21
+371,LG,LG Sm-47,SmartThermostat,299,2,El software tiene bugs frecuentes,2025-09-08,dummy,el software tiene bugs frecuentes,1,0,['software'],2025-09-08
+372,Bose,Bose He-71,Headphones,399,1,La pantalla es muy brillante y no es muy buena para la vista,2025-03-09,dummy,la pantalla es muy brillante y no es muy buena para la vista,1,0,['screen'],2025-03-09
+373,Asus,Asus La-25,Laptop,149,2,"Construcción frágil, cruje al presionar",2025-02-14,dummy,"construcción frágil, cruje al presionar",1,0,['build'],2025-02-14
+374,Asus,Asus Ta-23,Tablet,99,2,El rendimiento es muy bajo y no es muy bueno,2025-06-10,dummy,el rendimiento es muy bajo y no es muy bueno,1,0,['performance'],2025-06-10
+375,Panasonic,Panasonic Sm-74,SmartSecurity,999,2,El sonido es muy bajo y no es muy bueno,2025-10-06,dummy,el sonido es muy bajo y no es muy bueno,1,0,[],2025-10-06
+376,Toshiba,Toshiba Sm-43,SmartCamera,99,4,El rendimiento es muy bueno y la batería dura mucho,2025-02-26,dummy,el rendimiento es muy bueno y la batería dura mucho,0,1,"['battery', 'performance']",2025-02-26
+377,Bose,Bose Mo-64,Monitor,999,5,El hardware es muy bueno y la batería dura mucho,2025-08-09,dummy,el hardware es muy bueno y la batería dura mucho,0,1,['battery'],2025-08-09
+378,Sennheiser,Sennheiser Sm-12,SmartHome,199,3,Se calienta y la batería dura poco,2025-03-30,dummy,se calienta y la batería dura poco,0,0,['battery'],2025-03-30
+379,Microsoft,Microsoft Sm-71,SmartDoorbell,99,2,El rendimiento es muy bajo y no es muy bueno,2025-09-18,dummy,el rendimiento es muy bajo y no es muy bueno,1,0,['performance'],2025-09-18
+380,Beats,Beats La-98,Laptop,499,5,El sonido es muy bueno y la batería dura mucho,2025-05-19,dummy,el sonido es muy bueno y la batería dura mucho,0,1,['battery'],2025-05-19
+381,Acer,Acer La-54,Laptop,699,3,"Construcción frágil, cruje al presionar",2025-07-24,dummy,"construcción frágil, cruje al presionar",0,0,['build'],2025-07-24
+382,Philips,Philips Mo-72,Monitor,299,3,Se calienta y la batería dura poco,2025-05-23,dummy,se calienta y la batería dura poco,0,0,['battery'],2025-05-23
+383,Asus,Asus Sm-19,SmartCamera,149,3,El sonido es muy bajo y no es muy bueno,2025-05-26,dummy,el sonido es muy bajo y no es muy bueno,0,0,[],2025-05-26
+384,Panasonic,Panasonic La-14,Laptop,199,2,La pantalla es muy brillante y no es muy buena para la vista,2025-07-28,dummy,la pantalla es muy brillante y no es muy buena para la vista,1,0,['screen'],2025-07-28
+385,JBL,JBL Sm-63,SmartLock,199,3,El software tiene bugs frecuentes,2025-08-20,dummy,el software tiene bugs frecuentes,0,0,['software'],2025-08-20
+386,Samsung,Samsung Sm-36,SmartLight,699,1,El rendimiento es muy bajo y no es muy bueno,2025-08-24,dummy,el rendimiento es muy bajo y no es muy bueno,1,0,['performance'],2025-08-24
+387,LG,LG Sm-65,SmartLock,999,2,El rendimiento es muy bajo y no es muy bueno,2025-07-07,dummy,el rendimiento es muy bajo y no es muy bueno,1,0,['performance'],2025-07-07
+388,Bose,Bose Sm-17,SmartSecurity,399,3,Se calienta y la batería dura poco,2025-02-18,dummy,se calienta y la batería dura poco,0,0,['battery'],2025-02-18
+389,Acer,Acer Sm-98,SmartDoorbell,299,4,El software es muy bueno y la batería dura mucho,2025-06-02,dummy,el software es muy bueno y la batería dura mucho,0,1,"['battery', 'software']",2025-06-02
+390,Bose,Bose Sm-23,SmartSecurity,499,4,El hardware es muy bueno y la batería dura mucho,2025-05-14,dummy,el hardware es muy bueno y la batería dura mucho,0,1,['battery'],2025-05-14
+391,Beats,Beats Sm-85,SmartTV,149,4,El rendimiento es muy bueno y la batería dura mucho,2025-10-06,dummy,el rendimiento es muy bueno y la batería dura mucho,0,1,"['battery', 'performance']",2025-10-06
+392,Bose,Bose Ke-31,Keyboard,149,3,Se calienta y la batería dura poco,2025-09-16,dummy,se calienta y la batería dura poco,0,0,['battery'],2025-09-16
+393,Asus,Asus Sm-14,SmartTV,99,1,El software tiene bugs frecuentes,2025-03-15,dummy,el software tiene bugs frecuentes,1,0,['software'],2025-03-15
+394,Samsung,Samsung Mo-17,Monitor,999,5,Excelente batería y buen rendimiento,2025-04-07,dummy,excelente batería y buen rendimiento,0,1,"['battery', 'performance']",2025-04-07
+395,Nvidia,Nvidia La-31,Laptop,999,4,Relación precio calidad muy buena,2025-06-08,dummy,relación precio calidad muy buena,0,1,['build'],2025-06-08
+396,Beats,Beats Sm-59,SmartSpeaker,499,1,El rendimiento es muy bajo y no es muy bueno,2025-03-13,dummy,el rendimiento es muy bajo y no es muy bueno,1,0,['performance'],2025-03-13
+397,Toshiba,Toshiba Sm-18,SmartTV,299,3,El software tiene bugs frecuentes,2025-05-01,dummy,el software tiene bugs frecuentes,0,0,['software'],2025-05-01
+398,JBL,JBL Sm-14,SmartThermostat,299,4,El rendimiento es muy bueno y la batería dura mucho,2025-02-23,dummy,el rendimiento es muy bueno y la batería dura mucho,0,1,"['battery', 'performance']",2025-02-23
+399,Microsoft,Microsoft Mo-52,Monitor,99,2,El sonido es muy bajo y no es muy bueno,2025-07-22,dummy,el sonido es muy bajo y no es muy bueno,1,0,[],2025-07-22
+400,Sennheiser,Sennheiser Sm-72,SmartCamera,399,5,El precio es muy bueno y la batería dura mucho,2025-08-30,dummy,el precio es muy bueno y la batería dura mucho,0,1,['battery'],2025-08-30
+401,Samsung,Samsung Sm-78,Smartphone,399,4,El precio es muy bueno y la batería dura mucho,2025-07-30,dummy,el precio es muy bueno y la batería dura mucho,0,1,['battery'],2025-07-30
+402,Sennheiser,Sennheiser Sm-55,SmartCamera,199,5,El rendimiento es muy bueno y la batería dura mucho,2025-05-31,dummy,el rendimiento es muy bueno y la batería dura mucho,0,1,"['battery', 'performance']",2025-05-31
+403,SteelSeries,SteelSeries Sm-35,SmartCamera,149,5,El rendimiento es muy bueno y la batería dura mucho,2025-07-22,dummy,el rendimiento es muy bueno y la batería dura mucho,0,1,"['battery', 'performance']",2025-07-22
+404,AMD,AMD Sm-64,SmartHome,499,4,Relación precio calidad muy buena,2025-07-31,dummy,relación precio calidad muy buena,0,1,['build'],2025-07-31
+405,Sony,Sony Sm-78,Smartwatch,99,3,El rendimiento es muy bajo y no es muy bueno,2025-07-10,dummy,el rendimiento es muy bajo y no es muy bueno,0,0,['performance'],2025-07-10
+406,Razer,Razer Sm-79,Smartphone,199,4,El precio es muy bueno y la batería dura mucho,2025-08-14,dummy,el precio es muy bueno y la batería dura mucho,0,1,['battery'],2025-08-14
+407,JBL,JBL Sm-26,SmartThermostat,149,4,El sonido es muy bueno y la batería dura mucho,2025-08-21,dummy,el sonido es muy bueno y la batería dura mucho,0,1,['battery'],2025-08-21
+408,Panasonic,Panasonic Sm-10,SmartDoorbell,699,1,La pantalla es muy brillante y no es muy buena para la vista,2025-03-16,dummy,la pantalla es muy brillante y no es muy buena para la vista,1,0,['screen'],2025-03-16
+409,Apple,Apple Sm-38,SmartCamera,299,5,El rendimiento es muy bueno y la batería dura mucho,2025-03-15,dummy,el rendimiento es muy bueno y la batería dura mucho,0,1,"['battery', 'performance']",2025-03-15
+410,LG,LG Sm-31,SmartSpeaker,149,2,El sonido es muy bajo y no es muy bueno,2025-09-27,dummy,el sonido es muy bajo y no es muy bueno,1,0,[],2025-09-27
+411,SteelSeries,SteelSeries He-39,Headphones,199,1,Se calienta y la batería dura poco,2025-07-17,dummy,se calienta y la batería dura poco,1,0,['battery'],2025-07-17
+412,Google,Google Sm-40,SmartThermostat,99,4,El hardware es muy bueno y la batería dura mucho,2025-05-22,dummy,el hardware es muy bueno y la batería dura mucho,0,1,['battery'],2025-05-22
+413,Sennheiser,Sennheiser Mo-55,Monitor,199,4,El sonido es muy bueno y la batería dura mucho,2025-05-30,dummy,el sonido es muy bueno y la batería dura mucho,0,1,['battery'],2025-05-30
+414,JBL,JBL Sm-68,SmartSecurity,999,2,El sonido es muy bajo y no es muy bueno,2025-08-05,dummy,el sonido es muy bajo y no es muy bueno,1,0,[],2025-08-05
+415,HP,HP Ke-80,Keyboard,499,5,El hardware es muy bueno y la batería dura mucho,2025-06-02,dummy,el hardware es muy bueno y la batería dura mucho,0,1,['battery'],2025-06-02
+416,Google,Google Sm-17,SmartHome,999,5,El diseño es muy bueno y la batería dura mucho,2025-09-30,dummy,el diseño es muy bueno y la batería dura mucho,0,1,['battery'],2025-09-30
+417,AMD,AMD Sm-92,SmartDoorbell,999,2,La pantalla es muy brillante y no es muy buena para la vista,2025-02-27,dummy,la pantalla es muy brillante y no es muy buena para la vista,1,0,['screen'],2025-02-27
+418,HyperX,HyperX Sm-75,SmartThermostat,399,2,Se calienta y la batería dura poco,2025-05-30,dummy,se calienta y la batería dura poco,1,0,['battery'],2025-05-30
+419,Google,Google Sm-23,SmartDoorbell,699,3,La pantalla es muy brillante y no es muy buena para la vista,2025-03-06,dummy,la pantalla es muy brillante y no es muy buena para la vista,0,0,['screen'],2025-03-06
+420,Bose,Bose Sm-58,SmartLight,199,3,El software tiene bugs frecuentes,2025-09-12,dummy,el software tiene bugs frecuentes,0,0,['software'],2025-09-12
+421,Intel,Intel Ta-88,Tablet,199,5,El precio es muy bueno y la batería dura mucho,2025-06-09,dummy,el precio es muy bueno y la batería dura mucho,0,1,['battery'],2025-06-09
+422,Google,Google La-20,Laptop,399,3,"Construcción frágil, cruje al presionar",2025-02-20,dummy,"construcción frágil, cruje al presionar",0,0,['build'],2025-02-20
+423,JBL,JBL La-91,Laptop,699,1,El sonido es muy bajo y no es muy bueno,2025-05-18,dummy,el sonido es muy bajo y no es muy bueno,1,0,[],2025-05-18
+424,Corsair,Corsair He-86,Headphones,199,1,El software tiene bugs frecuentes,2025-03-19,dummy,el software tiene bugs frecuentes,1,0,['software'],2025-03-19
+425,Nintendo,Nintendo Sm-87,SmartSpeaker,999,4,El software es muy bueno y la batería dura mucho,2025-05-07,dummy,el software es muy bueno y la batería dura mucho,0,1,"['battery', 'software']",2025-05-07
+426,Samsung,Samsung Sm-76,SmartLock,399,2,El sonido es muy bajo y no es muy bueno,2025-03-04,dummy,el sonido es muy bajo y no es muy bueno,1,0,[],2025-03-04
+427,SteelSeries,SteelSeries Mo-12,Monitor,699,2,La pantalla es muy brillante y no es muy buena para la vista,2025-09-30,dummy,la pantalla es muy brillante y no es muy buena para la vista,1,0,['screen'],2025-09-30
+428,Philips,Philips Sm-58,SmartThermostat,999,1,El sonido es muy bajo y no es muy bueno,2025-04-11,dummy,el sonido es muy bajo y no es muy bueno,1,0,[],2025-04-11
+429,Philips,Philips He-35,Headphones,499,2,El software tiene bugs frecuentes,2025-05-29,dummy,el software tiene bugs frecuentes,1,0,['software'],2025-05-29
+430,Panasonic,Panasonic He-16,Headphones,299,3,El sonido es muy bajo y no es muy bueno,2025-08-09,dummy,el sonido es muy bajo y no es muy bueno,0,0,[],2025-08-09
+431,Panasonic,Panasonic Ta-18,Tablet,999,5,Relación precio calidad muy buena,2025-08-10,dummy,relación precio calidad muy buena,0,1,['build'],2025-08-10
+432,Bose,Bose Sm-85,SmartThermostat,699,4,El software es muy bueno y la batería dura mucho,2025-06-29,dummy,el software es muy bueno y la batería dura mucho,0,1,"['battery', 'software']",2025-06-29
+433,Logitech,Logitech Sm-70,SmartDoorbell,149,5,El software es muy bueno y la batería dura mucho,2025-04-30,dummy,el software es muy bueno y la batería dura mucho,0,1,"['battery', 'software']",2025-04-30
+434,Corsair,Corsair Sm-51,SmartTV,99,5,El rendimiento es muy bueno y la batería dura mucho,2025-05-16,dummy,el rendimiento es muy bueno y la batería dura mucho,0,1,"['battery', 'performance']",2025-05-16
+435,Microsoft,Microsoft Sm-47,SmartCamera,149,5,El software es muy bueno y la batería dura mucho,2025-06-18,dummy,el software es muy bueno y la batería dura mucho,0,1,"['battery', 'software']",2025-06-18
+436,Samsung,Samsung Sm-94,SmartThermostat,99,3,Se calienta y la batería dura poco,2025-05-24,dummy,se calienta y la batería dura poco,0,0,['battery'],2025-05-24
+437,Microsoft,Microsoft Sm-80,SmartThermostat,99,1,El software tiene bugs frecuentes,2025-04-25,dummy,el software tiene bugs frecuentes,1,0,['software'],2025-04-25
+438,Samsung,Samsung Sm-25,SmartLock,99,3,El sonido es muy bajo y no es muy bueno,2025-03-26,dummy,el sonido es muy bajo y no es muy bueno,0,0,[],2025-03-26
+439,Dell,Dell Ta-91,Tablet,699,3,Se calienta y la batería dura poco,2025-07-28,dummy,se calienta y la batería dura poco,0,0,['battery'],2025-07-28
+440,Sennheiser,Sennheiser Sm-51,SmartSecurity,499,2,El rendimiento es muy bajo y no es muy bueno,2025-06-16,dummy,el rendimiento es muy bajo y no es muy bueno,1,0,['performance'],2025-06-16
+441,Beats,Beats Sm-79,SmartCamera,199,4,Relación precio calidad muy buena,2025-05-15,dummy,relación precio calidad muy buena,0,1,['build'],2025-05-15
+442,Acer,Acer Ke-10,Keyboard,199,1,El sonido es muy bajo y no es muy bueno,2025-07-13,dummy,el sonido es muy bajo y no es muy bueno,1,0,[],2025-07-13
+443,HyperX,HyperX Sm-98,SmartLock,699,2,"Construcción frágil, cruje al presionar",2025-07-17,dummy,"construcción frágil, cruje al presionar",1,0,['build'],2025-07-17
+444,Intel,Intel Sm-91,SmartThermostat,299,5,El precio es muy bueno y la batería dura mucho,2025-07-08,dummy,el precio es muy bueno y la batería dura mucho,0,1,['battery'],2025-07-08
+445,LG,LG Mo-18,Monitor,99,3,El software tiene bugs frecuentes,2025-09-22,dummy,el software tiene bugs frecuentes,0,0,['software'],2025-09-22
+446,Beats,Beats Sm-66,SmartHome,499,1,El software tiene bugs frecuentes,2025-07-26,dummy,el software tiene bugs frecuentes,1,0,['software'],2025-07-26
+447,Philips,Philips Sm-55,SmartThermostat,499,4,El hardware es muy bueno y la batería dura mucho,2025-06-25,dummy,el hardware es muy bueno y la batería dura mucho,0,1,['battery'],2025-06-25
+448,Microsoft,Microsoft Sm-26,SmartCamera,299,5,El rendimiento es muy bueno y la batería dura mucho,2025-04-01,dummy,el rendimiento es muy bueno y la batería dura mucho,0,1,"['battery', 'performance']",2025-04-01
+449,Microsoft,Microsoft Ke-97,Keyboard,199,3,La pantalla es muy brillante y no es muy buena para la vista,2025-07-14,dummy,la pantalla es muy brillante y no es muy buena para la vista,0,0,['screen'],2025-07-14
+450,Beats,Beats Sm-58,SmartLock,149,3,"Construcción frágil, cruje al presionar",2025-09-08,dummy,"construcción frágil, cruje al presionar",0,0,['build'],2025-09-08
+451,Google,Google Sm-43,Smartphone,99,5,El sonido es muy bueno y la batería dura mucho,2025-10-07,dummy,el sonido es muy bueno y la batería dura mucho,0,1,['battery'],2025-10-07
+452,Sony,Sony Sm-41,SmartThermostat,199,5,El software es muy bueno y la batería dura mucho,2025-09-13,dummy,el software es muy bueno y la batería dura mucho,0,1,"['battery', 'software']",2025-09-13
+453,Microsoft,Microsoft Sm-90,SmartDoorbell,499,3,La pantalla es muy brillante y no es muy buena para la vista,2025-04-09,dummy,la pantalla es muy brillante y no es muy buena para la vista,0,0,['screen'],2025-04-09
+454,Logitech,Logitech Sm-91,SmartThermostat,399,1,El rendimiento es muy bajo y no es muy bueno,2025-04-29,dummy,el rendimiento es muy bajo y no es muy bueno,1,0,['performance'],2025-04-29
+455,SteelSeries,SteelSeries Mo-88,Monitor,499,3,Se calienta y la batería dura poco,2025-05-08,dummy,se calienta y la batería dura poco,0,0,['battery'],2025-05-08
+456,HyperX,HyperX Sm-28,SmartCamera,299,1,Se calienta y la batería dura poco,2025-10-06,dummy,se calienta y la batería dura poco,1,0,['battery'],2025-10-06
+457,Lenovo,Lenovo Sm-14,SmartSecurity,299,4,El rendimiento es muy bueno y la batería dura mucho,2025-02-18,dummy,el rendimiento es muy bueno y la batería dura mucho,0,1,"['battery', 'performance']",2025-02-18
+458,Philips,Philips La-27,Laptop,699,1,Se calienta y la batería dura poco,2025-08-16,dummy,se calienta y la batería dura poco,1,0,['battery'],2025-08-16
+459,Philips,Philips Sm-93,SmartLock,999,5,El software es muy bueno y la batería dura mucho,2025-08-17,dummy,el software es muy bueno y la batería dura mucho,0,1,"['battery', 'software']",2025-08-17
+460,HP,HP Sm-83,SmartLock,99,5,El software es muy bueno y la batería dura mucho,2025-08-22,dummy,el software es muy bueno y la batería dura mucho,0,1,"['battery', 'software']",2025-08-22
+461,Nintendo,Nintendo Sm-65,SmartLock,199,1,El rendimiento es muy bajo y no es muy bueno,2025-07-05,dummy,el rendimiento es muy bajo y no es muy bueno,1,0,['performance'],2025-07-05
+462,Bose,Bose Sm-13,SmartCamera,99,2,"Construcción frágil, cruje al presionar",2025-05-02,dummy,"construcción frágil, cruje al presionar",1,0,['build'],2025-05-02
+463,Apple,Apple Sm-44,SmartSecurity,299,5,El hardware es muy bueno y la batería dura mucho,2025-08-16,dummy,el hardware es muy bueno y la batería dura mucho,0,1,['battery'],2025-08-16
+464,Lenovo,Lenovo Sm-60,SmartSecurity,699,3,El software tiene bugs frecuentes,2025-05-24,dummy,el software tiene bugs frecuentes,0,0,['software'],2025-05-24
+465,JBL,JBL Sm-50,Smartphone,399,4,Pantalla nítida y colores vibrantes,2025-02-20,dummy,pantalla nítida y colores vibrantes,0,1,['screen'],2025-02-20
+466,Nintendo,Nintendo Sm-32,SmartLock,499,4,Excelente batería y buen rendimiento,2025-09-20,dummy,excelente batería y buen rendimiento,0,1,"['battery', 'performance']",2025-09-20
+467,Philips,Philips Sm-20,SmartThermostat,499,3,Se calienta y la batería dura poco,2025-09-26,dummy,se calienta y la batería dura poco,0,0,['battery'],2025-09-26
+468,Toshiba,Toshiba Sm-70,SmartSpeaker,299,4,El rendimiento es muy bueno y la batería dura mucho,2025-08-12,dummy,el rendimiento es muy bueno y la batería dura mucho,0,1,"['battery', 'performance']",2025-08-12
+469,Asus,Asus Sm-34,SmartLock,699,4,El rendimiento es muy bueno y la batería dura mucho,2025-06-27,dummy,el rendimiento es muy bueno y la batería dura mucho,0,1,"['battery', 'performance']",2025-06-27
+470,Microsoft,Microsoft Sm-34,SmartDoorbell,149,1,La pantalla es muy brillante y no es muy buena para la vista,2025-05-07,dummy,la pantalla es muy brillante y no es muy buena para la vista,1,0,['screen'],2025-05-07
+471,Sony,Sony Sm-84,SmartLock,299,1,El rendimiento es muy bajo y no es muy bueno,2025-07-27,dummy,el rendimiento es muy bajo y no es muy bueno,1,0,['performance'],2025-07-27
+472,Intel,Intel Ke-78,Keyboard,699,4,El precio es muy bueno y la batería dura mucho,2025-09-14,dummy,el precio es muy bueno y la batería dura mucho,0,1,['battery'],2025-09-14
+473,Google,Google Sm-45,SmartSecurity,199,5,Pantalla nítida y colores vibrantes,2025-06-28,dummy,pantalla nítida y colores vibrantes,0,1,['screen'],2025-06-28
+474,Philips,Philips Sm-15,SmartSpeaker,99,1,Se calienta y la batería dura poco,2025-03-03,dummy,se calienta y la batería dura poco,1,0,['battery'],2025-03-03
+475,Samsung,Samsung Sm-76,SmartThermostat,499,4,Relación precio calidad muy buena,2025-08-27,dummy,relación precio calidad muy buena,0,1,['build'],2025-08-27
+476,LG,LG Sm-90,Smartwatch,99,1,El rendimiento es muy bajo y no es muy bueno,2025-04-25,dummy,el rendimiento es muy bajo y no es muy bueno,1,0,['performance'],2025-04-25
+477,Samsung,Samsung Sm-16,SmartSpeaker,399,3,El software tiene bugs frecuentes,2025-05-17,dummy,el software tiene bugs frecuentes,0,0,['software'],2025-05-17
+478,LG,LG La-88,Laptop,199,5,El hardware es muy bueno y la batería dura mucho,2025-06-30,dummy,el hardware es muy bueno y la batería dura mucho,0,1,['battery'],2025-06-30
+479,Lenovo,Lenovo He-31,Headphones,999,2,El rendimiento es muy bajo y no es muy bueno,2025-07-02,dummy,el rendimiento es muy bajo y no es muy bueno,1,0,['performance'],2025-07-02
+480,Sony,Sony Sm-20,SmartLock,999,1,El rendimiento es muy bajo y no es muy bueno,2025-06-20,dummy,el rendimiento es muy bajo y no es muy bueno,1,0,['performance'],2025-06-20
+481,Intel,Intel Sm-26,SmartCamera,99,3,La pantalla es muy brillante y no es muy buena para la vista,2025-08-08,dummy,la pantalla es muy brillante y no es muy buena para la vista,0,0,['screen'],2025-08-08
+482,Logitech,Logitech Sm-95,SmartLock,149,1,Se calienta y la batería dura poco,2025-04-20,dummy,se calienta y la batería dura poco,1,0,['battery'],2025-04-20
+483,Lenovo,Lenovo Sm-39,SmartLock,999,1,Se calienta y la batería dura poco,2025-06-26,dummy,se calienta y la batería dura poco,1,0,['battery'],2025-06-26
+484,HyperX,HyperX Ta-90,Tablet,199,3,El rendimiento es muy bajo y no es muy bueno,2025-02-19,dummy,el rendimiento es muy bajo y no es muy bueno,0,0,['performance'],2025-02-19
+485,Sony,Sony Sm-62,SmartSpeaker,149,4,El diseño es muy bueno y la batería dura mucho,2025-10-05,dummy,el diseño es muy bueno y la batería dura mucho,0,1,['battery'],2025-10-05
+486,Samsung,Samsung Sm-34,Smartphone,999,2,"Construcción frágil, cruje al presionar",2025-08-03,dummy,"construcción frágil, cruje al presionar",1,0,['build'],2025-08-03
+487,Beats,Beats He-73,Headphones,99,2,El rendimiento es muy bajo y no es muy bueno,2025-07-16,dummy,el rendimiento es muy bajo y no es muy bueno,1,0,['performance'],2025-07-16
+488,Panasonic,Panasonic Sm-46,SmartHome,299,5,El precio es muy bueno y la batería dura mucho,2025-09-16,dummy,el precio es muy bueno y la batería dura mucho,0,1,['battery'],2025-09-16
+489,Nvidia,Nvidia Sm-99,SmartLock,199,4,El rendimiento es muy bueno y la batería dura mucho,2025-05-28,dummy,el rendimiento es muy bueno y la batería dura mucho,0,1,"['battery', 'performance']",2025-05-28
+490,JBL,JBL Sm-74,SmartHome,699,4,El rendimiento es muy bueno y la batería dura mucho,2025-06-27,dummy,el rendimiento es muy bueno y la batería dura mucho,0,1,"['battery', 'performance']",2025-06-27
+491,Nintendo,Nintendo Sm-86,SmartHome,149,3,El sonido es muy bajo y no es muy bueno,2025-10-08,dummy,el sonido es muy bajo y no es muy bueno,0,0,[],2025-10-08
+492,Samsung,Samsung Sm-68,SmartDoorbell,149,1,El sonido es muy bajo y no es muy bueno,2025-03-14,dummy,el sonido es muy bajo y no es muy bueno,1,0,[],2025-03-14
+493,SteelSeries,SteelSeries Sm-94,SmartTV,199,4,Pantalla nítida y colores vibrantes,2025-04-23,dummy,pantalla nítida y colores vibrantes,0,1,['screen'],2025-04-23
+494,Beats,Beats Sm-87,SmartLock,99,5,El rendimiento es muy bueno y la batería dura mucho,2025-02-25,dummy,el rendimiento es muy bueno y la batería dura mucho,0,1,"['battery', 'performance']",2025-02-25
+495,Bose,Bose La-57,Laptop,999,1,El rendimiento es muy bajo y no es muy bueno,2025-08-13,dummy,el rendimiento es muy bajo y no es muy bueno,1,0,['performance'],2025-08-13
+496,AMD,AMD Sm-56,SmartTV,99,3,El sonido es muy bajo y no es muy bueno,2025-09-02,dummy,el sonido es muy bajo y no es muy bueno,0,0,[],2025-09-02
+497,Sennheiser,Sennheiser Mo-83,Monitor,299,3,El sonido es muy bajo y no es muy bueno,2025-06-04,dummy,el sonido es muy bajo y no es muy bueno,0,0,[],2025-06-04
+498,Intel,Intel Ta-40,Tablet,299,3,La pantalla es muy brillante y no es muy buena para la vista,2025-04-23,dummy,la pantalla es muy brillante y no es muy buena para la vista,0,0,['screen'],2025-04-23
+499,Razer,Razer Sm-45,SmartDoorbell,149,2,El software tiene bugs frecuentes,2025-06-18,dummy,el software tiene bugs frecuentes,1,0,['software'],2025-06-18
